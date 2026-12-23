@@ -1,7 +1,6 @@
 # E-Commerce & Smart Logistics Command Center
 
-A three-page Power BI dashboard for a Vietnamese e-commerce and logistics business, built end to end
-with Claude: synthetic Star Schema data in Python, a semantic model edited through the Power BI
+A three-page Power BI dashboard for a Vietnamese e-commerce and logistics business, built end to end: synthetic Star Schema data in Python, a semantic model edited through the Power BI
 Modeling MCP server, and report pages generated as Power BI Project files (PBIP / PBIR) from a
 layout plan, with a futuristic dark theme.
 
