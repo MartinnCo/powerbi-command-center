@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "CommandCenter"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "992bf0ba-0f15-4f02-a14e-2dd2f1795147"
+  }
+}

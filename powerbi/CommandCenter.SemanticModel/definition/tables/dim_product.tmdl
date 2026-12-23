@@ -1,0 +1,79 @@
+table dim_product
+	lineageTag: 7cee06fd-cd07-44b6-bdc3-1fe1bb1d119a
+
+	column product_id
+		dataType: string
+		lineageTag: 62bfb9e6-e965-4490-b865-7a199d6d8132
+		summarizeBy: none
+		sourceColumn: product_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column product_name
+		dataType: string
+		lineageTag: f060c971-bc54-43e2-a92c-8c48fabc8ca3
+		summarizeBy: none
+		sourceColumn: product_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column category
+		dataType: string
+		lineageTag: 2b48e7a3-8cf7-4c50-b482-6dd6f631c06e
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = Automatic
+
+	column sub_category
+		dataType: string
+		lineageTag: 01116fed-ee67-42c5-9a27-74f0bd8bf51e
+		summarizeBy: none
+		sourceColumn: sub_category
+
+		annotation SummarizationSetBy = Automatic
+
+	column list_price
+		dataType: decimal
+		formatString: #,0
+		lineageTag: 804b41cc-5b2b-47e4-bce8-ebee35580859
+		summarizeBy: none
+		sourceColumn: list_price
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	column unit_cost
+		dataType: decimal
+		formatString: #,0
+		lineageTag: be36e640-b606-4abe-bc15-ee444ff64a22
+		summarizeBy: none
+		sourceColumn: unit_cost
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	column supplier_name
+		dataType: string
+		lineageTag: bc0dac04-363e-4e43-8300-0d11e2158820
+		summarizeBy: none
+		sourceColumn: supplier_name
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_product = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_product.csv"),[Delimiter=",", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"product_id", type text}, {"product_name", type text}, {"category", type text}, {"sub_category", type text}, {"list_price", Currency.Type}, {"unit_cost", Currency.Type}, {"supplier_name", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

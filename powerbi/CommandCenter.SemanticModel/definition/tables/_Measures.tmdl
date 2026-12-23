@@ -1,0 +1,303 @@
+/// Container for all report measures.
+table _Measures
+	lineageTag: d5c56826-dd41-4d35-ae35-7725b307d28d
+
+	/// Quantity x unit price, all order statuses, in USD (VND / FX rate).
+	measure 'Gross Sales' =
+			DIVIDE (
+			    SUMX ( fact_orders, fact_orders[quantity] * fact_orders[unit_price] ),
+			    [FX Rate VND per USD]
+			)
+		displayFolder: 01 Revenue
+		lineageTag: d9f8634f-babd-440e-95c7-c05355d48904
+
+		formatStringDefinition =
+				VAR _v = ABS ( SELECTEDMEASURE () )
+				RETURN
+				    SWITCH (
+				        TRUE (),
+				        _v >= 1000000, """$""#,0,,.00""M""",
+				        _v >= 1000, """$""#,0,.0""K""",
+				        """$""#,0"
+				    )
+
+	/// Total discount, all order statuses, in USD.
+	measure 'Discount Amount' =
+			DIVIDE (
+			    SUM ( fact_orders[discount_amount] ),
+			    [FX Rate VND per USD]
+			)
+		displayFolder: 01 Revenue
+		lineageTag: 250b5153-7bee-428e-825c-d22bd09e7671
+
+		formatStringDefinition =
+				VAR _v = ABS ( SELECTEDMEASURE () )
+				RETURN
+				    SWITCH (
+				        TRUE (),
+				        _v >= 1000000, """$""#,0,,.00""M""",
+				        _v >= 1000, """$""#,0,.0""K""",
+				        """$""#,0"
+				    )
+
+	/// Gross sales minus discount, Completed orders only.
+	measure 'Net Revenue' =
+			CALCULATE (
+			    [Gross Sales] - [Discount Amount],
+			    fact_orders[order_status] = "Completed"
+			)
+		displayFolder: 01 Revenue
+		lineageTag: ce66ec0e-ab9a-4ff4-8d45-61f83fdf7706
+
+		formatStringDefinition =
+				VAR _v = ABS ( SELECTEDMEASURE () )
+				RETURN
+				    SWITCH (
+				        TRUE (),
+				        _v >= 1000000, """$""#,0,,.00""M""",
+				        _v >= 1000, """$""#,0,.0""K""",
+				        """$""#,0"
+				    )
+
+	/// Discount as a share of gross sales.
+	measure 'Discount Rate %' = DIVIDE ( [Discount Amount], [Gross Sales] )
+		formatString: 0.0%
+		displayFolder: 01 Revenue
+		lineageTag: ef3f6303-7ca7-4b27-a3f6-8565e3969783
+
+	/// Net revenue, same period last year.
+	measure 'Net Revenue PY' = CALCULATE ( [Net Revenue], SAMEPERIODLASTYEAR ( dim_date[date] ) )
+		displayFolder: 01 Revenue
+		lineageTag: e2939ba5-4d62-4d86-be49-b4cd8279ced5
+
+		formatStringDefinition =
+				VAR _v = ABS ( SELECTEDMEASURE () )
+				RETURN
+				    SWITCH (
+				        TRUE (),
+				        _v >= 1000000, """$""#,0,,.00""M""",
+				        _v >= 1000, """$""#,0,.0""K""",
+				        """$""#,0"
+				    )
+
+	/// Year-over-year change; blank when prior year is empty.
+	measure 'Net Revenue YoY %' =
+			VAR _cur = [Net Revenue]
+			VAR _py = [Net Revenue PY]
+			RETURN
+			    IF ( NOT ISBLANK ( _py ), DIVIDE ( _cur - _py, _py ) )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 01 Revenue
+		lineageTag: b2d1f0b8-7e75-4928-a63e-0a7322a83f9f
+
+	/// Net revenue, previous month.
+	measure 'Net Revenue PM' = CALCULATE ( [Net Revenue], DATEADD ( dim_date[date], -1, MONTH ) )
+		displayFolder: 01 Revenue
+		lineageTag: dc5dccbd-f8ca-4bab-9fc6-a2523d3a6821
+
+		formatStringDefinition =
+				VAR _v = ABS ( SELECTEDMEASURE () )
+				RETURN
+				    SWITCH (
+				        TRUE (),
+				        _v >= 1000000, """$""#,0,,.00""M""",
+				        _v >= 1000, """$""#,0,.0""K""",
+				        """$""#,0"
+				    )
+
+	/// Month-over-month change; blank when prior month is empty.
+	measure 'Net Revenue MoM %' =
+			VAR _cur = [Net Revenue]
+			VAR _pm = [Net Revenue PM]
+			RETURN
+			    IF ( NOT ISBLANK ( _pm ), DIVIDE ( _cur - _pm, _pm ) )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 01 Revenue
+		lineageTag: 8f2cc415-5694-4b02-b74f-de8d50917596
+
+	/// Cost of goods sold, Completed orders only, in USD.
+	measure COGS =
+			CALCULATE (
+			    DIVIDE (
+			        SUMX ( fact_orders, fact_orders[quantity] * RELATED ( dim_product[unit_cost] ) ),
+			        [FX Rate VND per USD]
+			    ),
+			    fact_orders[order_status] = "Completed"
+			)
+		displayFolder: 02 Profit
+		lineageTag: 974316e4-6090-4014-b2c7-e0878759fe15
+
+		formatStringDefinition =
+				VAR _v = ABS ( SELECTEDMEASURE () )
+				RETURN
+				    SWITCH (
+				        TRUE (),
+				        _v >= 1000000, """$""#,0,,.00""M""",
+				        _v >= 1000, """$""#,0,.0""K""",
+				        """$""#,0"
+				    )
+
+	/// Net revenue minus COGS.
+	measure 'Gross Profit' = [Net Revenue] - [COGS]
+		displayFolder: 02 Profit
+		lineageTag: b3fae343-5d31-4334-a303-5bfac198642d
+
+		formatStringDefinition =
+				VAR _v = ABS ( SELECTEDMEASURE () )
+				RETURN
+				    SWITCH (
+				        TRUE (),
+				        _v >= 1000000, """$""#,0,,.00""M""",
+				        _v >= 1000, """$""#,0,.0""K""",
+				        """$""#,0"
+				    )
+
+	/// Gross profit as a share of net revenue.
+	measure 'Gross Margin %' = DIVIDE ( [Gross Profit], [Net Revenue] )
+		formatString: 0.0%
+		displayFolder: 02 Profit
+		lineageTag: 504f23de-1e5f-4265-af18-bf3255394524
+
+	/// Change in gross margin vs last year, percentage points.
+	measure 'Gross Margin % YoY pp' =
+			VAR _py = CALCULATE ( [Gross Margin %], SAMEPERIODLASTYEAR ( dim_date[date] ) )
+			RETURN
+			    IF ( NOT ISBLANK ( _py ), ( [Gross Margin %] - _py ) * 100 )
+		formatString: +0.0" pp";-0.0" pp";0.0" pp"
+		displayFolder: 02 Profit
+		lineageTag: 4c89718d-a452-4d6c-99f8-a9ffbca1aaa8
+
+	/// All orders, any status.
+	measure 'Total Orders' = COUNTROWS ( fact_orders )
+		formatString: #,0
+		displayFolder: 03 Orders
+		lineageTag: e39cbc97-e93e-407c-8066-e878301a78b9
+
+	/// Orders with status Completed.
+	measure 'Completed Orders' = CALCULATE ( [Total Orders], fact_orders[order_status] = "Completed" )
+		formatString: #,0
+		displayFolder: 03 Orders
+		lineageTag: 78d709db-2bf0-4ddd-88aa-92d07ee3da75
+
+	/// Average order value of Completed orders.
+	measure AOV = DIVIDE ( [Net Revenue], [Completed Orders] )
+		formatString: "$"#,0
+		displayFolder: 03 Orders
+		lineageTag: 3b84c549-3748-4bf1-b77a-cfdafa57251f
+
+	/// Returned orders as a share of all orders.
+	measure 'Return Rate %' =
+			DIVIDE (
+			    CALCULATE ( [Total Orders], fact_orders[order_status] = "Returned" ),
+			    [Total Orders]
+			)
+		formatString: 0.0%
+		displayFolder: 03 Orders
+		lineageTag: 671b33e3-f861-425b-9f92-40b462f6f3bc
+
+	/// Year-over-year change in orders.
+	measure 'Total Orders YoY %' =
+			VAR _cur = [Total Orders]
+			VAR _py = CALCULATE ( [Total Orders], SAMEPERIODLASTYEAR ( dim_date[date] ) )
+			RETURN
+			    IF ( NOT ISBLANK ( _py ), DIVIDE ( _cur - _py, _py ) )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 03 Orders
+		lineageTag: e9d4531f-6848-4562-bb9a-43cb0fec6ad3
+
+	/// Year-over-year change in AOV.
+	measure 'AOV YoY %' =
+			VAR _cur = [AOV]
+			VAR _py = CALCULATE ( [AOV], SAMEPERIODLASTYEAR ( dim_date[date] ) )
+			RETURN
+			    IF ( NOT ISBLANK ( _py ), DIVIDE ( _cur - _py, _py ) )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 03 Orders
+		lineageTag: 4103799f-a949-48f9-8df8-8f3c352939a7
+
+	/// Orders that reached the customer.
+	measure 'Delivered Orders' = CALCULATE ( [Total Orders], fact_orders[delivery_status] <> "Not Delivered" )
+		formatString: #,0
+		displayFolder: 04 Logistics
+		lineageTag: 57d975e8-b078-4ea6-b01b-fc3290f59967
+
+	/// Delivered within target SLA, share of delivered orders.
+	measure 'On-Time Delivery %' =
+			DIVIDE (
+			    CALCULATE ( [Total Orders], fact_orders[delivery_status] = "On Time" ),
+			    [Delivered Orders]
+			)
+		formatString: 0.0%
+		displayFolder: 04 Logistics
+		lineageTag: f3a8ae89-f183-46eb-98f9-5b5c63c77398
+
+	/// Delivered after target SLA, share of delivered orders.
+	measure 'Late Rate %' =
+			DIVIDE (
+			    CALCULATE ( [Total Orders], fact_orders[delivery_status] = "Late" ),
+			    [Delivered Orders]
+			)
+		formatString: 0.0%
+		displayFolder: 04 Logistics
+		lineageTag: 47e3e0f1-4be5-479b-9041-403a2631f61a
+
+	/// Average hours from order to delivery.
+	measure 'Avg Delivery Hours' = AVERAGE ( fact_orders[delivery_hours] )
+		formatString: 0.0" h"
+		displayFolder: 04 Logistics
+		lineageTag: 95ef0e66-d316-4562-bb1b-1f00deac707a
+
+	/// Order-weighted target SLA of delivered orders.
+	measure 'Target SLA Hours' =
+			AVERAGEX (
+			    FILTER ( fact_orders, NOT ISBLANK ( fact_orders[delivery_hours] ) ),
+			    RELATED ( dim_region[target_sla_hours] )
+			)
+		formatString: 0.0" h"
+		displayFolder: 04 Logistics
+		lineageTag: 31d0aa57-f187-403e-ab7a-4ed4d1ca68a9
+
+	/// Average delivery hours minus target.
+	measure 'SLA Gap Hours' = [Avg Delivery Hours] - [Target SLA Hours]
+		formatString: +0.0" h";-0.0" h";0.0" h"
+		displayFolder: 04 Logistics
+		lineageTag: 958229da-ecfd-4254-9014-75fdc10e2bc8
+
+	/// Change in on-time rate vs last year, percentage points.
+	measure 'On-Time Delivery % YoY pp' =
+			VAR _py = CALCULATE ( [On-Time Delivery %], SAMEPERIODLASTYEAR ( dim_date[date] ) )
+			RETURN
+			    IF ( NOT ISBLANK ( _py ), ( [On-Time Delivery %] - _py ) * 100 )
+		formatString: +0.0" pp";-0.0" pp";0.0" pp"
+		displayFolder: 04 Logistics
+		lineageTag: fc8d7b98-9fcb-4490-97dd-91ac5e19951a
+
+	/// Average customer rating (1-5).
+	measure 'Avg Rating' = AVERAGE ( fact_orders[customer_rating] )
+		formatString: 0.00
+		displayFolder: 05 Customers
+		lineageTag: cbcb8274-1e84-4626-9180-0885b3103a2b
+
+	/// Customers with at least one order.
+	measure 'Active Customers' = DISTINCTCOUNT ( fact_orders[customer_id] )
+		formatString: #,0
+		displayFolder: 05 Customers
+		lineageTag: 15bb6d52-3113-42b6-a653-4fd0b31202ba
+
+	/// Fixed exchange rate used to show money in USD (assumption, not a market rate). Change this one value to re-base every money measure.
+	measure 'FX Rate VND per USD' = 25000
+		formatString: #,0
+		isHidden
+		displayFolder: 00 Settings
+		lineageTag: 8099af67-5386-4846-bf89-d42502a11cc6
+
+	column Value
+		isHidden
+		lineageTag: 73ece32a-a4a7-4ba4-875c-ce1e7eaf9f4e
+		isNameInferred
+		sourceColumn: [Value]
+
+	partition _Measures = calculated
+		mode: import
+		source = { BLANK () }
+

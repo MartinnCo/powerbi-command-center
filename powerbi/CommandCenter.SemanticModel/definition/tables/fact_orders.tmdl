@@ -1,0 +1,163 @@
+table fact_orders
+	lineageTag: 0557db33-0694-4d05-86f9-248e21f569f3
+
+	column order_id
+		dataType: string
+		lineageTag: 4a489018-ef92-42f7-80b2-4a18e0335e56
+		summarizeBy: none
+		sourceColumn: order_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column order_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 77ddf1d2-9d11-4152-8d0a-255fd5a2d6a3
+		summarizeBy: none
+		sourceColumn: order_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column ship_date
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 08357f24-60f5-40ef-9a79-b718ce2c971f
+		summarizeBy: none
+		sourceColumn: ship_date
+
+		annotation SummarizationSetBy = Automatic
+
+	column delivery_date
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: c9f6809a-7e5a-4fcd-8ada-270f47841fbd
+		summarizeBy: none
+		sourceColumn: delivery_date
+
+		annotation SummarizationSetBy = Automatic
+
+	column customer_id
+		dataType: string
+		lineageTag: eb4c5dae-a883-4d98-a4a2-62ffe9f8f5fd
+		summarizeBy: none
+		sourceColumn: customer_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column product_id
+		dataType: string
+		lineageTag: 479d3591-f9b1-4dc4-9571-5c02c69cda75
+		summarizeBy: none
+		sourceColumn: product_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column region_id
+		dataType: string
+		lineageTag: b60e2ab1-97a4-4fd7-b89e-361700679462
+		summarizeBy: none
+		sourceColumn: region_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column channel
+		dataType: string
+		lineageTag: aa00de95-532d-4a6c-87a2-3a8c6cc9b6c9
+		summarizeBy: none
+		sourceColumn: channel
+
+		annotation SummarizationSetBy = Automatic
+
+	column quantity
+		dataType: int64
+		formatString: 0
+		lineageTag: 35d3f66f-7f9c-4f12-99e1-7ba8460e0d57
+		summarizeBy: sum
+		sourceColumn: quantity
+
+		annotation SummarizationSetBy = Automatic
+
+	column unit_price
+		dataType: decimal
+		formatString: #,0
+		lineageTag: 3af7dd20-2532-4360-a7e2-4c843b02363e
+		summarizeBy: sum
+		sourceColumn: unit_price
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	column discount_amount
+		dataType: decimal
+		formatString: #,0
+		lineageTag: 54c4a132-8f64-473e-8172-153186d5030d
+		summarizeBy: sum
+		sourceColumn: discount_amount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	column shipping_cost
+		dataType: decimal
+		formatString: #,0
+		lineageTag: 7bcc1623-1b3b-4356-9240-71daddaeb2f8
+		summarizeBy: sum
+		sourceColumn: shipping_cost
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	column order_status
+		dataType: string
+		lineageTag: c4996acf-8fef-4623-8f4b-81aa372ab111
+		summarizeBy: none
+		sourceColumn: order_status
+
+		annotation SummarizationSetBy = Automatic
+
+	column delivery_status
+		dataType: string
+		lineageTag: dc2b53ca-3e2e-418f-8e61-0c0eb1fbbd8a
+		summarizeBy: none
+		sourceColumn: delivery_status
+
+		annotation SummarizationSetBy = Automatic
+
+	column delivery_hours
+		dataType: double
+		lineageTag: e7fb7d26-c78a-4ed8-8ab9-80e9a4615d86
+		summarizeBy: sum
+		sourceColumn: delivery_hours
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column customer_rating
+		dataType: int64
+		formatString: 0
+		lineageTag: c42e1c8e-2bbb-48a4-9448-491c2823aa64
+		summarizeBy: sum
+		sourceColumn: customer_rating
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_orders = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_orders.csv"),[Delimiter=",", Columns=16, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"order_id", type text}, {"order_date", type date}, {"ship_date", type datetime}, {"delivery_date", type datetime}, {"customer_id", type text}, {"product_id", type text}, {"region_id", type text}, {"channel", type text}, {"quantity", Int64.Type}, {"unit_price", Currency.Type}, {"discount_amount", Currency.Type}, {"shipping_cost", Currency.Type}, {"order_status", type text}, {"delivery_status", type text}, {"delivery_hours", type number}, {"customer_rating", Int64.Type}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

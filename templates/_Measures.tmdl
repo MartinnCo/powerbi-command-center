@@ -1,0 +1,274 @@
+createOrReplace
+
+	/// Container for all report measures.
+	table _Measures
+
+		/// Quantity x unit price, all order statuses, in USD (VND / FX rate).
+		measure 'Gross Sales' =
+				DIVIDE (
+				    SUMX ( fact_orders, fact_orders[quantity] * fact_orders[unit_price] ),
+				    [FX Rate VND per USD]
+				)
+			displayFolder: 01 Revenue
+
+			formatStringDefinition =
+					VAR _v = ABS ( SELECTEDMEASURE () )
+					RETURN
+					    SWITCH (
+					        TRUE (),
+					        _v >= 1000000, """$""#,0,,.00""M""",
+					        _v >= 1000, """$""#,0,.0""K""",
+					        """$""#,0"
+					    )
+
+		/// Total discount, all order statuses, in USD.
+		measure 'Discount Amount' =
+				DIVIDE (
+				    SUM ( fact_orders[discount_amount] ),
+				    [FX Rate VND per USD]
+				)
+			displayFolder: 01 Revenue
+
+			formatStringDefinition =
+					VAR _v = ABS ( SELECTEDMEASURE () )
+					RETURN
+					    SWITCH (
+					        TRUE (),
+					        _v >= 1000000, """$""#,0,,.00""M""",
+					        _v >= 1000, """$""#,0,.0""K""",
+					        """$""#,0"
+					    )
+
+		/// Gross sales minus discount, Completed orders only.
+		measure 'Net Revenue' =
+				CALCULATE (
+				    [Gross Sales] - [Discount Amount],
+				    fact_orders[order_status] = "Completed"
+				)
+			displayFolder: 01 Revenue
+
+			formatStringDefinition =
+					VAR _v = ABS ( SELECTEDMEASURE () )
+					RETURN
+					    SWITCH (
+					        TRUE (),
+					        _v >= 1000000, """$""#,0,,.00""M""",
+					        _v >= 1000, """$""#,0,.0""K""",
+					        """$""#,0"
+					    )
+
+		/// Discount as a share of gross sales.
+		measure 'Discount Rate %' = DIVIDE ( [Discount Amount], [Gross Sales] )
+			formatString: 0.0%
+			displayFolder: 01 Revenue
+
+		/// Net revenue, same period last year.
+		measure 'Net Revenue PY' = CALCULATE ( [Net Revenue], SAMEPERIODLASTYEAR ( dim_date[date] ) )
+			displayFolder: 01 Revenue
+
+			formatStringDefinition =
+					VAR _v = ABS ( SELECTEDMEASURE () )
+					RETURN
+					    SWITCH (
+					        TRUE (),
+					        _v >= 1000000, """$""#,0,,.00""M""",
+					        _v >= 1000, """$""#,0,.0""K""",
+					        """$""#,0"
+					    )
+
+		/// Year-over-year change; blank when prior year is empty.
+		measure 'Net Revenue YoY %' =
+				VAR _cur = [Net Revenue]
+				VAR _py = [Net Revenue PY]
+				RETURN
+				    IF ( NOT ISBLANK ( _py ), DIVIDE ( _cur - _py, _py ) )
+			formatString: +0.0%;-0.0%;0.0%
+			displayFolder: 01 Revenue
+
+		/// Net revenue, previous month.
+		measure 'Net Revenue PM' = CALCULATE ( [Net Revenue], DATEADD ( dim_date[date], -1, MONTH ) )
+			displayFolder: 01 Revenue
+
+			formatStringDefinition =
+					VAR _v = ABS ( SELECTEDMEASURE () )
+					RETURN
+					    SWITCH (
+					        TRUE (),
+					        _v >= 1000000, """$""#,0,,.00""M""",
+					        _v >= 1000, """$""#,0,.0""K""",
+					        """$""#,0"
+					    )
+
+		/// Month-over-month change; blank when prior month is empty.
+		measure 'Net Revenue MoM %' =
+				VAR _cur = [Net Revenue]
+				VAR _pm = [Net Revenue PM]
+				RETURN
+				    IF ( NOT ISBLANK ( _pm ), DIVIDE ( _cur - _pm, _pm ) )
+			formatString: +0.0%;-0.0%;0.0%
+			displayFolder: 01 Revenue
+
+		/// Cost of goods sold, Completed orders only, in USD.
+		measure COGS =
+				CALCULATE (
+				    DIVIDE (
+				        SUMX ( fact_orders, fact_orders[quantity] * RELATED ( dim_product[unit_cost] ) ),
+				        [FX Rate VND per USD]
+				    ),
+				    fact_orders[order_status] = "Completed"
+				)
+			displayFolder: 02 Profit
+
+			formatStringDefinition =
+					VAR _v = ABS ( SELECTEDMEASURE () )
+					RETURN
+					    SWITCH (
+					        TRUE (),
+					        _v >= 1000000, """$""#,0,,.00""M""",
+					        _v >= 1000, """$""#,0,.0""K""",
+					        """$""#,0"
+					    )
+
+		/// Net revenue minus COGS.
+		measure 'Gross Profit' = [Net Revenue] - [COGS]
+			displayFolder: 02 Profit
+
+			formatStringDefinition =
+					VAR _v = ABS ( SELECTEDMEASURE () )
+					RETURN
+					    SWITCH (
+					        TRUE (),
+					        _v >= 1000000, """$""#,0,,.00""M""",
+					        _v >= 1000, """$""#,0,.0""K""",
+					        """$""#,0"
+					    )
+
+		/// Gross profit as a share of net revenue.
+		measure 'Gross Margin %' = DIVIDE ( [Gross Profit], [Net Revenue] )
+			formatString: 0.0%
+			displayFolder: 02 Profit
+
+		/// Change in gross margin vs last year, percentage points.
+		measure 'Gross Margin % YoY pp' =
+				VAR _py = CALCULATE ( [Gross Margin %], SAMEPERIODLASTYEAR ( dim_date[date] ) )
+				RETURN
+				    IF ( NOT ISBLANK ( _py ), ( [Gross Margin %] - _py ) * 100 )
+			formatString: +0.0" pp";-0.0" pp";0.0" pp"
+			displayFolder: 02 Profit
+
+		/// All orders, any status.
+		measure 'Total Orders' = COUNTROWS ( fact_orders )
+			formatString: #,0
+			displayFolder: 03 Orders
+
+		/// Orders with status Completed.
+		measure 'Completed Orders' = CALCULATE ( [Total Orders], fact_orders[order_status] = "Completed" )
+			formatString: #,0
+			displayFolder: 03 Orders
+
+		/// Average order value of Completed orders.
+		measure AOV = DIVIDE ( [Net Revenue], [Completed Orders] )
+			formatString: "$"#,0
+			displayFolder: 03 Orders
+
+		/// Returned orders as a share of all orders.
+		measure 'Return Rate %' =
+				DIVIDE (
+				    CALCULATE ( [Total Orders], fact_orders[order_status] = "Returned" ),
+				    [Total Orders]
+				)
+			formatString: 0.0%
+			displayFolder: 03 Orders
+
+		/// Year-over-year change in orders.
+		measure 'Total Orders YoY %' =
+				VAR _cur = [Total Orders]
+				VAR _py = CALCULATE ( [Total Orders], SAMEPERIODLASTYEAR ( dim_date[date] ) )
+				RETURN
+				    IF ( NOT ISBLANK ( _py ), DIVIDE ( _cur - _py, _py ) )
+			formatString: +0.0%;-0.0%;0.0%
+			displayFolder: 03 Orders
+
+		/// Year-over-year change in AOV.
+		measure 'AOV YoY %' =
+				VAR _cur = [AOV]
+				VAR _py = CALCULATE ( [AOV], SAMEPERIODLASTYEAR ( dim_date[date] ) )
+				RETURN
+				    IF ( NOT ISBLANK ( _py ), DIVIDE ( _cur - _py, _py ) )
+			formatString: +0.0%;-0.0%;0.0%
+			displayFolder: 03 Orders
+
+		/// Orders that reached the customer.
+		measure 'Delivered Orders' = CALCULATE ( [Total Orders], fact_orders[delivery_status] <> "Not Delivered" )
+			formatString: #,0
+			displayFolder: 04 Logistics
+
+		/// Delivered within target SLA, share of delivered orders.
+		measure 'On-Time Delivery %' =
+				DIVIDE (
+				    CALCULATE ( [Total Orders], fact_orders[delivery_status] = "On Time" ),
+				    [Delivered Orders]
+				)
+			formatString: 0.0%
+			displayFolder: 04 Logistics
+
+		/// Delivered after target SLA, share of delivered orders.
+		measure 'Late Rate %' =
+				DIVIDE (
+				    CALCULATE ( [Total Orders], fact_orders[delivery_status] = "Late" ),
+				    [Delivered Orders]
+				)
+			formatString: 0.0%
+			displayFolder: 04 Logistics
+
+		/// Average hours from order to delivery.
+		measure 'Avg Delivery Hours' = AVERAGE ( fact_orders[delivery_hours] )
+			formatString: 0.0" h"
+			displayFolder: 04 Logistics
+
+		/// Order-weighted target SLA of delivered orders.
+		measure 'Target SLA Hours' =
+				AVERAGEX (
+				    FILTER ( fact_orders, NOT ISBLANK ( fact_orders[delivery_hours] ) ),
+				    RELATED ( dim_region[target_sla_hours] )
+				)
+			formatString: 0.0" h"
+			displayFolder: 04 Logistics
+
+		/// Average delivery hours minus target.
+		measure 'SLA Gap Hours' = [Avg Delivery Hours] - [Target SLA Hours]
+			formatString: +0.0" h";-0.0" h";0.0" h"
+			displayFolder: 04 Logistics
+
+		/// Change in on-time rate vs last year, percentage points.
+		measure 'On-Time Delivery % YoY pp' =
+				VAR _py = CALCULATE ( [On-Time Delivery %], SAMEPERIODLASTYEAR ( dim_date[date] ) )
+				RETURN
+				    IF ( NOT ISBLANK ( _py ), ( [On-Time Delivery %] - _py ) * 100 )
+			formatString: +0.0" pp";-0.0" pp";0.0" pp"
+			displayFolder: 04 Logistics
+
+		/// Average customer rating (1-5).
+		measure 'Avg Rating' = AVERAGE ( fact_orders[customer_rating] )
+			formatString: 0.00
+			displayFolder: 05 Customers
+
+		/// Customers with at least one order.
+		measure 'Active Customers' = DISTINCTCOUNT ( fact_orders[customer_id] )
+			formatString: #,0
+			displayFolder: 05 Customers
+
+		/// Fixed exchange rate used to show money in USD (assumption, not a market rate). Change this one value to re-base every money measure.
+		measure 'FX Rate VND per USD' = 25000
+			formatString: #,0
+			isHidden
+			displayFolder: 00 Settings
+
+		column Value
+			isHidden
+			isNameInferred
+			sourceColumn: [Value]
+
+		partition _Measures = calculated
+			mode: import
+			source = { BLANK () }

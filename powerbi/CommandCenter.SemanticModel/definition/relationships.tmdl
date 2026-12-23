@@ -1,0 +1,16 @@
+relationship 7401a568-b6dc-6573-35f2-10a5b32a8e90
+	fromColumn: fact_orders.order_date
+	toColumn: dim_date.date
+
+relationship 82a80120-a993-787e-51a3-bd3f6030d5bd
+	fromColumn: fact_orders.customer_id
+	toColumn: dim_customer.customer_id
+
+relationship 29c6c2ec-f4eb-22f6-c2c3-a5b845bb87f0
+	fromColumn: fact_orders.product_id
+	toColumn: dim_product.product_id
+
+relationship 2e36b96b-2187-9f23-fd34-2b3a4efbcdda
+	fromColumn: fact_orders.region_id
+	toColumn: dim_region.region_id
+

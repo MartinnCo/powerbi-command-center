@@ -1,0 +1,1001 @@
+﻿customer_id,segment,tier,city,region_id,signup_date
+C00001,SMB,Platinum,Binh Duong,R05,2026-05-08
+C00002,Consumer,Silver,Nghe An,R03,2024-01-01
+C00003,SMB,Gold,An Giang,R06,2026-09-08
+C00004,SMB,Gold,Binh Duong,R05,2024-10-03
+C00005,Consumer,Silver,Bac Ninh,R01,2023-11-11
+C00006,Enterprise,Gold,Ho Chi Minh City,R05,2022-01-02
+C00007,SMB,Silver,Hue,R03,2024-12-13
+C00008,SMB,Gold,Ha Nam,R01,2025-02-11
+C00009,Consumer,Silver,Hanoi,R01,2026-09-05
+C00010,Consumer,Silver,Ho Chi Minh City,R05,2025-06-20
+C00011,Consumer,Silver,Bac Ninh,R01,2022-02-22
+C00012,Enterprise,Gold,Thai Binh,R02,2024-09-27
+C00013,SMB,Gold,Bac Ninh,R01,2025-08-03
+C00014,SMB,Silver,Quang Nam,R03,2024-05-25
+C00015,Consumer,Silver,Quang Nam,R03,2024-01-28
+C00016,Consumer,Gold,Buon Ma Thuot,R04,2025-11-29
+C00017,Consumer,Silver,Hanoi,R01,2024-12-14
+C00018,Consumer,Silver,Hanoi,R01,2025-04-16
+C00019,SMB,Platinum,Dong Nai,R05,2024-03-29
+C00020,SMB,Gold,Thai Binh,R02,2023-05-06
+C00021,SMB,Silver,Ho Chi Minh City,R05,2024-07-04
+C00022,Consumer,Silver,Hanoi,R01,2026-08-19
+C00023,Enterprise,Silver,Hanoi,R01,2024-11-29
+C00024,SMB,Silver,Ha Nam,R01,2025-06-01
+C00025,SMB,Silver,Hue,R03,2022-08-07
+C00026,Consumer,Silver,Nghe An,R03,2026-10-09
+C00027,Consumer,Silver,Binh Duong,R05,2023-03-08
+C00028,Consumer,Silver,Thai Binh,R02,2026-09-10
+C00029,Consumer,Silver,Pleiku,R04,2024-02-26
+C00030,SMB,Gold,Ho Chi Minh City,R05,2026-06-09
+C00031,SMB,Silver,Ha Nam,R01,2026-04-23
+C00032,Enterprise,Gold,Quang Nam,R03,2025-08-25
+C00033,Consumer,Silver,Thai Binh,R02,2026-06-05
+C00034,Consumer,Silver,Nghe An,R03,2024-12-11
+C00035,Consumer,Silver,Hanoi,R01,2026-02-06
+C00036,Consumer,Silver,Ho Chi Minh City,R05,2022-10-31
+C00037,Consumer,Silver,An Giang,R06,2022-05-04
+C00038,Consumer,Silver,Hanoi,R01,2024-08-16
+C00039,Consumer,Silver,Binh Duong,R05,2025-11-29
+C00040,SMB,Gold,Ho Chi Minh City,R05,2025-09-12
+C00041,Consumer,Gold,Quang Ninh,R02,2024-07-20
+C00042,SMB,Silver,Binh Duong,R05,2024-07-07
+C00043,SMB,Silver,Binh Duong,R05,2024-12-11
+C00044,Consumer,Silver,Kien Giang,R06,2026-03-12
+C00045,SMB,Platinum,An Giang,R06,2026-01-24
+C00046,SMB,Gold,Bac Ninh,R01,2022-07-13
+C00047,Consumer,Gold,Da Nang,R03,2024-11-16
+C00048,Consumer,Silver,Pleiku,R04,2023-11-03
+C00049,SMB,Silver,Hanoi,R01,2025-11-11
+C00050,Consumer,Gold,Hai Phong,R02,2024-06-11
+C00051,Consumer,Silver,An Giang,R06,2026-10-15
+C00052,Consumer,Gold,Hanoi,R01,2024-02-02
+C00053,SMB,Gold,Hue,R03,2025-04-12
+C00054,SMB,Gold,Ho Chi Minh City,R05,2022-07-11
+C00055,SMB,Gold,Thai Binh,R02,2026-07-03
+C00056,SMB,Silver,Nghe An,R03,2022-09-28
+C00057,Consumer,Silver,Can Tho,R06,2023-10-30
+C00058,Consumer,Gold,Quang Nam,R03,2026-01-17
+C00059,Consumer,Silver,Bac Ninh,R01,2026-09-03
+C00060,Consumer,Silver,Bac Ninh,R01,2024-05-04
+C00061,SMB,Silver,An Giang,R06,2024-05-05
+C00062,Consumer,Silver,Ha Nam,R01,2022-03-27
+C00063,Consumer,Gold,Hue,R03,2026-09-23
+C00064,SMB,Silver,Hanoi,R01,2022-01-30
+C00065,SMB,Gold,Hue,R03,2022-02-16
+C00066,Consumer,Silver,Can Tho,R06,2024-04-15
+C00067,Consumer,Silver,Hue,R03,2022-01-07
+C00068,Consumer,Silver,Can Tho,R06,2022-10-17
+C00069,Consumer,Platinum,Hanoi,R01,2025-01-12
+C00070,Consumer,Silver,Nghe An,R03,2025-05-28
+C00071,Consumer,Silver,Ho Chi Minh City,R05,2023-06-10
+C00072,Consumer,Silver,Quang Nam,R03,2025-11-03
+C00073,SMB,Gold,Ha Nam,R01,2024-12-08
+C00074,Consumer,Silver,Binh Duong,R05,2023-02-07
+C00075,Consumer,Silver,Nghe An,R03,2025-06-10
+C00076,Consumer,Silver,Buon Ma Thuot,R04,2024-11-10
+C00077,Consumer,Silver,Can Tho,R06,2025-12-03
+C00078,SMB,Gold,Hanoi,R01,2022-09-30
+C00079,Consumer,Silver,Quang Ninh,R02,2023-02-12
+C00080,SMB,Gold,Bac Ninh,R01,2023-06-20
+C00081,SMB,Gold,Nghe An,R03,2023-08-26
+C00082,Consumer,Silver,Bac Ninh,R01,2026-04-17
+C00083,SMB,Silver,Ho Chi Minh City,R05,2025-07-16
+C00084,Consumer,Silver,Ha Nam,R01,2024-08-17
+C00085,Consumer,Silver,Dong Nai,R05,2024-08-11
+C00086,Consumer,Silver,Ha Nam,R01,2026-04-12
+C00087,SMB,Silver,Quang Ninh,R02,2024-02-28
+C00088,Consumer,Silver,Quang Ninh,R02,2023-02-02
+C00089,Consumer,Silver,Binh Duong,R05,2022-08-30
+C00090,Consumer,Silver,Quang Nam,R03,2023-08-06
+C00091,Consumer,Gold,Hai Phong,R02,2025-02-26
+C00092,SMB,Silver,Dong Nai,R05,2024-04-10
+C00093,Consumer,Gold,Buon Ma Thuot,R04,2024-01-15
+C00094,Consumer,Gold,Bac Ninh,R01,2024-04-26
+C00095,Consumer,Silver,Can Tho,R06,2026-09-16
+C00096,SMB,Gold,Quang Ninh,R02,2026-10-26
+C00097,Consumer,Gold,Ha Nam,R01,2022-10-12
+C00098,Consumer,Silver,Nghe An,R03,2022-07-21
+C00099,Consumer,Silver,Ha Nam,R01,2023-03-07
+C00100,Enterprise,Platinum,Hanoi,R01,2026-02-11
+C00101,Enterprise,Platinum,Ho Chi Minh City,R05,2024-03-21
+C00102,SMB,Gold,Ha Nam,R01,2026-03-04
+C00103,Consumer,Silver,Binh Duong,R05,2025-02-14
+C00104,Enterprise,Silver,Can Tho,R06,2024-09-02
+C00105,SMB,Gold,Dong Nai,R05,2023-05-12
+C00106,SMB,Silver,Binh Duong,R05,2023-08-30
+C00107,Consumer,Gold,Ho Chi Minh City,R05,2022-09-18
+C00108,Consumer,Silver,Kien Giang,R06,2024-07-04
+C00109,Consumer,Silver,Quang Ninh,R02,2023-05-10
+C00110,Enterprise,Platinum,Bac Ninh,R01,2023-05-31
+C00111,Consumer,Gold,Nghe An,R03,2022-03-11
+C00112,Consumer,Silver,Pleiku,R04,2025-11-10
+C00113,Consumer,Silver,Bac Ninh,R01,2026-07-15
+C00114,Consumer,Silver,Binh Duong,R05,2024-05-28
+C00115,Consumer,Silver,Hanoi,R01,2024-08-03
+C00116,SMB,Platinum,Can Tho,R06,2026-06-22
+C00117,SMB,Gold,Ha Nam,R01,2024-06-21
+C00118,SMB,Silver,Hanoi,R01,2025-01-03
+C00119,Consumer,Gold,Bac Ninh,R01,2024-01-26
+C00120,SMB,Silver,Hanoi,R01,2024-06-26
+C00121,Consumer,Silver,Hanoi,R01,2024-07-09
+C00122,SMB,Platinum,Bac Ninh,R01,2025-06-08
+C00123,Consumer,Silver,Ha Nam,R01,2024-12-01
+C00124,Consumer,Gold,Bac Ninh,R01,2024-06-07
+C00125,Consumer,Silver,Hai Phong,R02,2022-05-14
+C00126,Consumer,Silver,Da Nang,R03,2026-05-15
+C00127,Consumer,Silver,Hai Phong,R02,2026-04-16
+C00128,Consumer,Silver,Thai Binh,R02,2022-11-22
+C00129,Consumer,Silver,Hanoi,R01,2023-06-02
+C00130,Consumer,Silver,Bac Ninh,R01,2026-09-13
+C00131,Consumer,Silver,Hanoi,R01,2023-07-21
+C00132,Enterprise,Gold,Binh Duong,R05,2025-12-03
+C00133,Consumer,Gold,Kien Giang,R06,2025-10-18
+C00134,Consumer,Silver,An Giang,R06,2026-02-27
+C00135,Consumer,Silver,Quang Nam,R03,2022-01-29
+C00136,Consumer,Silver,Buon Ma Thuot,R04,2024-05-01
+C00137,Enterprise,Gold,Hai Phong,R02,2024-09-24
+C00138,Consumer,Silver,Dong Nai,R05,2026-01-16
+C00139,SMB,Platinum,Ho Chi Minh City,R05,2023-01-31
+C00140,Consumer,Silver,Binh Duong,R05,2023-06-26
+C00141,Consumer,Silver,Ho Chi Minh City,R05,2022-11-14
+C00142,Consumer,Silver,Da Nang,R03,2025-09-06
+C00143,Enterprise,Silver,Binh Duong,R05,2026-10-29
+C00144,Consumer,Silver,Dong Nai,R05,2022-09-05
+C00145,Consumer,Silver,Hai Phong,R02,2023-02-16
+C00146,Consumer,Silver,Kien Giang,R06,2023-06-26
+C00147,Consumer,Silver,Bac Ninh,R01,2026-04-18
+C00148,Consumer,Silver,Kien Giang,R06,2024-02-26
+C00149,Consumer,Silver,Ho Chi Minh City,R05,2023-05-13
+C00150,Consumer,Silver,Ha Nam,R01,2023-07-23
+C00151,SMB,Gold,Ho Chi Minh City,R05,2024-11-21
+C00152,SMB,Silver,Ha Nam,R01,2023-11-14
+C00153,Consumer,Gold,Binh Duong,R05,2022-09-05
+C00154,Consumer,Gold,Binh Duong,R05,2025-12-17
+C00155,Consumer,Silver,Ho Chi Minh City,R05,2024-01-15
+C00156,SMB,Platinum,Binh Duong,R05,2023-03-29
+C00157,Consumer,Gold,Hanoi,R01,2025-07-08
+C00158,SMB,Platinum,Bac Ninh,R01,2025-08-07
+C00159,SMB,Gold,Nghe An,R03,2022-10-01
+C00160,SMB,Silver,Hanoi,R01,2022-05-11
+C00161,Consumer,Platinum,Da Nang,R03,2022-03-22
+C00162,Enterprise,Gold,Hanoi,R01,2025-09-12
+C00163,Consumer,Silver,Da Nang,R03,2025-01-08
+C00164,Consumer,Gold,Da Nang,R03,2025-10-29
+C00165,Consumer,Gold,Ho Chi Minh City,R05,2025-01-09
+C00166,Consumer,Silver,Bac Ninh,R01,2023-12-10
+C00167,SMB,Silver,Ho Chi Minh City,R05,2024-11-05
+C00168,SMB,Silver,Nghe An,R03,2025-06-28
+C00169,Consumer,Silver,Thai Binh,R02,2023-12-05
+C00170,Enterprise,Platinum,Nghe An,R03,2026-06-03
+C00171,Consumer,Silver,Quang Nam,R03,2026-05-06
+C00172,Consumer,Silver,Hanoi,R01,2025-11-13
+C00173,Consumer,Gold,Nghe An,R03,2026-10-17
+C00174,Enterprise,Gold,Hanoi,R01,2023-11-20
+C00175,Consumer,Silver,Quang Ninh,R02,2022-07-21
+C00176,Consumer,Silver,Pleiku,R04,2024-05-04
+C00177,Consumer,Silver,Quang Nam,R03,2025-08-08
+C00178,Enterprise,Gold,Binh Duong,R05,2025-10-06
+C00179,SMB,Gold,Ha Nam,R01,2023-11-17
+C00180,SMB,Gold,Kien Giang,R06,2023-06-01
+C00181,SMB,Silver,Binh Duong,R05,2024-02-25
+C00182,SMB,Platinum,Kien Giang,R06,2025-11-19
+C00183,Consumer,Gold,Ho Chi Minh City,R05,2022-04-17
+C00184,Consumer,Gold,Ha Nam,R01,2023-08-02
+C00185,SMB,Gold,Buon Ma Thuot,R04,2023-02-10
+C00186,SMB,Silver,Ha Nam,R01,2025-11-22
+C00187,Consumer,Silver,Binh Duong,R05,2024-04-08
+C00188,Consumer,Silver,Dong Nai,R05,2022-06-03
+C00189,SMB,Gold,Hanoi,R01,2023-04-07
+C00190,Consumer,Silver,An Giang,R06,2022-03-20
+C00191,Enterprise,Gold,Ha Nam,R01,2024-04-18
+C00192,Consumer,Silver,Buon Ma Thuot,R04,2026-10-26
+C00193,Consumer,Silver,Ho Chi Minh City,R05,2024-09-27
+C00194,SMB,Silver,Hanoi,R01,2026-03-14
+C00195,Consumer,Silver,Ho Chi Minh City,R05,2025-08-02
+C00196,Consumer,Gold,Binh Duong,R05,2026-04-07
+C00197,Consumer,Gold,Bac Ninh,R01,2023-07-03
+C00198,SMB,Silver,Hue,R03,2026-08-06
+C00199,Consumer,Gold,Hanoi,R01,2023-02-25
+C00200,Consumer,Silver,Ho Chi Minh City,R05,2024-02-13
+C00201,SMB,Silver,Ha Nam,R01,2025-04-16
+C00202,Enterprise,Gold,Kien Giang,R06,2023-05-21
+C00203,Consumer,Silver,Ho Chi Minh City,R05,2023-04-12
+C00204,Consumer,Silver,Hanoi,R01,2022-08-18
+C00205,Consumer,Platinum,Hai Phong,R02,2022-01-08
+C00206,Consumer,Platinum,Dong Nai,R05,2024-06-03
+C00207,Consumer,Silver,Dong Nai,R05,2026-10-07
+C00208,SMB,Gold,Nghe An,R03,2023-01-24
+C00209,Consumer,Gold,Hanoi,R01,2024-02-16
+C00210,Consumer,Silver,Bac Ninh,R01,2026-07-09
+C00211,SMB,Silver,Can Tho,R06,2025-09-24
+C00212,Consumer,Silver,Quang Nam,R03,2022-01-08
+C00213,Consumer,Silver,Binh Duong,R05,2024-06-02
+C00214,SMB,Gold,Hue,R03,2022-09-10
+C00215,SMB,Gold,Kien Giang,R06,2023-03-12
+C00216,SMB,Silver,Bac Ninh,R01,2023-03-11
+C00217,Consumer,Silver,Bac Ninh,R01,2024-12-16
+C00218,Consumer,Silver,Can Tho,R06,2022-12-17
+C00219,Enterprise,Gold,Can Tho,R06,2023-03-21
+C00220,Consumer,Gold,Thai Binh,R02,2023-02-03
+C00221,Consumer,Platinum,Hai Phong,R02,2023-09-22
+C00222,Consumer,Gold,Hue,R03,2025-03-03
+C00223,SMB,Silver,Quang Nam,R03,2023-12-07
+C00224,Enterprise,Gold,Hanoi,R01,2023-08-01
+C00225,Consumer,Gold,Binh Duong,R05,2024-07-02
+C00226,Enterprise,Silver,Ha Nam,R01,2024-12-20
+C00227,Consumer,Silver,Binh Duong,R05,2022-01-28
+C00228,Consumer,Silver,Bac Ninh,R01,2026-04-20
+C00229,SMB,Silver,Hanoi,R01,2026-06-05
+C00230,Consumer,Gold,Binh Duong,R05,2024-11-28
+C00231,Consumer,Gold,Quang Ninh,R02,2024-10-10
+C00232,Consumer,Silver,Binh Duong,R05,2025-05-10
+C00233,Enterprise,Platinum,Hanoi,R01,2024-02-17
+C00234,Consumer,Silver,Can Tho,R06,2023-10-07
+C00235,Enterprise,Platinum,Dong Nai,R05,2023-09-15
+C00236,SMB,Platinum,Dong Nai,R05,2022-10-09
+C00237,Consumer,Gold,Ha Nam,R01,2026-01-23
+C00238,SMB,Gold,Hai Phong,R02,2023-07-20
+C00239,Consumer,Gold,Thai Binh,R02,2023-05-17
+C00240,Consumer,Gold,Buon Ma Thuot,R04,2026-08-28
+C00241,SMB,Silver,Quang Ninh,R02,2024-06-12
+C00242,SMB,Gold,Hanoi,R01,2025-01-01
+C00243,Consumer,Silver,Thai Binh,R02,2023-03-09
+C00244,Consumer,Gold,Hanoi,R01,2023-05-05
+C00245,Consumer,Silver,Nghe An,R03,2025-07-08
+C00246,SMB,Gold,Hanoi,R01,2024-03-06
+C00247,Consumer,Silver,Ha Nam,R01,2022-09-18
+C00248,Consumer,Gold,Binh Duong,R05,2026-01-13
+C00249,Consumer,Silver,Da Nang,R03,2023-12-12
+C00250,Consumer,Silver,Hai Phong,R02,2025-03-25
+C00251,SMB,Platinum,Da Lat,R04,2023-08-26
+C00252,SMB,Platinum,Ho Chi Minh City,R05,2024-09-15
+C00253,Consumer,Gold,Hai Phong,R02,2025-09-30
+C00254,Consumer,Silver,Binh Duong,R05,2026-04-11
+C00255,Consumer,Gold,Can Tho,R06,2023-01-01
+C00256,SMB,Silver,Buon Ma Thuot,R04,2025-04-01
+C00257,SMB,Silver,An Giang,R06,2026-06-02
+C00258,Consumer,Silver,Dong Nai,R05,2025-02-07
+C00259,Consumer,Silver,Ha Nam,R01,2022-09-10
+C00260,Consumer,Silver,Nghe An,R03,2022-12-01
+C00261,Consumer,Platinum,Ho Chi Minh City,R05,2022-12-24
+C00262,SMB,Gold,An Giang,R06,2022-07-07
+C00263,Consumer,Silver,Da Nang,R03,2025-08-22
+C00264,Consumer,Silver,Ha Nam,R01,2026-08-30
+C00265,Enterprise,Gold,Pleiku,R04,2024-06-30
+C00266,Consumer,Silver,Hanoi,R01,2024-11-22
+C00267,Consumer,Gold,Dong Nai,R05,2025-09-26
+C00268,Consumer,Silver,Da Nang,R03,2024-01-04
+C00269,Consumer,Silver,Ho Chi Minh City,R05,2024-04-13
+C00270,Consumer,Silver,Dong Nai,R05,2024-11-05
+C00271,Consumer,Silver,Binh Duong,R05,2023-06-22
+C00272,Consumer,Silver,Dong Nai,R05,2022-04-20
+C00273,Consumer,Silver,Binh Duong,R05,2024-09-28
+C00274,Consumer,Silver,Dong Nai,R05,2025-12-21
+C00275,SMB,Gold,Binh Duong,R05,2022-05-10
+C00276,Consumer,Silver,Hanoi,R01,2023-01-18
+C00277,Consumer,Gold,Buon Ma Thuot,R04,2023-04-09
+C00278,Consumer,Gold,Ha Nam,R01,2025-11-20
+C00279,SMB,Silver,Ho Chi Minh City,R05,2024-06-09
+C00280,SMB,Silver,Binh Duong,R05,2024-07-31
+C00281,Consumer,Silver,Da Nang,R03,2025-02-12
+C00282,Consumer,Silver,Hanoi,R01,2023-05-03
+C00283,Consumer,Silver,Quang Ninh,R02,2025-06-12
+C00284,Consumer,Silver,Ho Chi Minh City,R05,2022-02-23
+C00285,Consumer,Silver,Bac Ninh,R01,2022-07-20
+C00286,Consumer,Silver,Ha Nam,R01,2025-12-10
+C00287,Consumer,Silver,Ho Chi Minh City,R05,2025-03-07
+C00288,Consumer,Silver,Ho Chi Minh City,R05,2022-11-08
+C00289,Consumer,Silver,Hanoi,R01,2024-02-13
+C00290,Consumer,Silver,Thai Binh,R02,2022-04-02
+C00291,SMB,Gold,An Giang,R06,2025-03-31
+C00292,Consumer,Silver,Binh Duong,R05,2025-08-26
+C00293,Enterprise,Gold,Ho Chi Minh City,R05,2023-05-07
+C00294,Consumer,Silver,Thai Binh,R02,2023-09-10
+C00295,SMB,Gold,Hai Phong,R02,2023-02-22
+C00296,Enterprise,Gold,Ha Nam,R01,2023-11-18
+C00297,Enterprise,Platinum,Ho Chi Minh City,R05,2023-04-26
+C00298,SMB,Gold,Ha Nam,R01,2023-03-12
+C00299,SMB,Silver,Hanoi,R01,2024-01-29
+C00300,SMB,Gold,Ho Chi Minh City,R05,2026-02-24
+C00301,SMB,Gold,An Giang,R06,2025-09-07
+C00302,Consumer,Silver,Ho Chi Minh City,R05,2023-06-09
+C00303,Consumer,Silver,Da Nang,R03,2026-07-22
+C00304,Consumer,Gold,Quang Nam,R03,2023-01-06
+C00305,SMB,Silver,Hue,R03,2026-05-26
+C00306,Consumer,Silver,Quang Ninh,R02,2023-06-30
+C00307,Consumer,Silver,Da Lat,R04,2024-08-11
+C00308,SMB,Silver,Da Nang,R03,2022-12-25
+C00309,Consumer,Gold,Binh Duong,R05,2025-09-06
+C00310,Consumer,Silver,Ho Chi Minh City,R05,2023-07-15
+C00311,Consumer,Silver,An Giang,R06,2026-03-20
+C00312,Consumer,Silver,Hanoi,R01,2022-05-27
+C00313,Consumer,Silver,Da Nang,R03,2024-06-04
+C00314,Consumer,Platinum,Hanoi,R01,2022-10-07
+C00315,Consumer,Platinum,Thai Binh,R02,2026-04-18
+C00316,Consumer,Silver,Hai Phong,R02,2024-01-06
+C00317,Consumer,Silver,Ha Nam,R01,2025-04-04
+C00318,SMB,Platinum,Dong Nai,R05,2026-04-01
+C00319,Consumer,Silver,Hue,R03,2024-08-02
+C00320,Enterprise,Silver,Can Tho,R06,2022-04-12
+C00321,Enterprise,Gold,Ha Nam,R01,2023-01-25
+C00322,Consumer,Silver,Ha Nam,R01,2023-01-11
+C00323,Consumer,Platinum,Da Nang,R03,2026-06-01
+C00324,Consumer,Silver,Ha Nam,R01,2026-05-22
+C00325,SMB,Gold,Ha Nam,R01,2024-04-21
+C00326,SMB,Silver,Can Tho,R06,2026-04-19
+C00327,SMB,Gold,Hanoi,R01,2023-03-10
+C00328,Consumer,Silver,Ha Nam,R01,2025-04-13
+C00329,SMB,Gold,Buon Ma Thuot,R04,2023-11-23
+C00330,Consumer,Gold,Quang Nam,R03,2023-03-01
+C00331,SMB,Silver,Ho Chi Minh City,R05,2023-03-18
+C00332,Consumer,Silver,Thai Binh,R02,2024-01-11
+C00333,SMB,Silver,Ho Chi Minh City,R05,2023-08-23
+C00334,SMB,Silver,Hanoi,R01,2023-01-08
+C00335,Consumer,Silver,Da Nang,R03,2023-08-13
+C00336,Consumer,Silver,Ho Chi Minh City,R05,2022-08-15
+C00337,Consumer,Gold,Binh Duong,R05,2026-09-07
+C00338,SMB,Silver,Hai Phong,R02,2023-11-02
+C00339,Consumer,Silver,Da Lat,R04,2022-07-09
+C00340,Enterprise,Gold,Bac Ninh,R01,2024-10-12
+C00341,Consumer,Gold,Hanoi,R01,2026-04-07
+C00342,Enterprise,Silver,Ha Nam,R01,2023-09-27
+C00343,SMB,Gold,Binh Duong,R05,2026-01-31
+C00344,Consumer,Silver,Thai Binh,R02,2024-12-13
+C00345,SMB,Silver,Ho Chi Minh City,R05,2025-07-28
+C00346,SMB,Silver,Ha Nam,R01,2023-06-07
+C00347,Enterprise,Gold,Binh Duong,R05,2022-03-07
+C00348,Consumer,Silver,Dong Nai,R05,2023-09-03
+C00349,Consumer,Silver,Bac Ninh,R01,2026-06-19
+C00350,Consumer,Gold,Ha Nam,R01,2025-10-26
+C00351,Consumer,Silver,Bac Ninh,R01,2025-10-15
+C00352,Consumer,Silver,Ho Chi Minh City,R05,2026-03-30
+C00353,Consumer,Gold,Hanoi,R01,2023-10-21
+C00354,Consumer,Silver,Da Lat,R04,2023-07-23
+C00355,Consumer,Silver,Quang Nam,R03,2026-06-21
+C00356,Consumer,Platinum,Binh Duong,R05,2024-10-05
+C00357,SMB,Silver,Quang Nam,R03,2023-06-10
+C00358,SMB,Gold,Da Nang,R03,2023-05-06
+C00359,Consumer,Silver,Can Tho,R06,2026-03-28
+C00360,Consumer,Gold,Bac Ninh,R01,2022-04-05
+C00361,Enterprise,Gold,Binh Duong,R05,2022-04-19
+C00362,Consumer,Silver,Ha Nam,R01,2025-07-25
+C00363,Consumer,Silver,Nghe An,R03,2022-01-03
+C00364,Consumer,Platinum,Ho Chi Minh City,R05,2022-10-29
+C00365,SMB,Gold,Dong Nai,R05,2026-10-14
+C00366,Consumer,Silver,Binh Duong,R05,2024-01-21
+C00367,SMB,Gold,Ha Nam,R01,2025-07-07
+C00368,SMB,Gold,Da Nang,R03,2024-05-09
+C00369,Consumer,Gold,Hai Phong,R02,2022-06-09
+C00370,SMB,Gold,Buon Ma Thuot,R04,2022-11-22
+C00371,SMB,Platinum,Nghe An,R03,2025-09-04
+C00372,Consumer,Silver,Hai Phong,R02,2022-06-16
+C00373,Consumer,Silver,Thai Binh,R02,2024-11-14
+C00374,Consumer,Silver,Ha Nam,R01,2023-09-06
+C00375,Consumer,Silver,Hai Phong,R02,2023-10-16
+C00376,Consumer,Gold,Ha Nam,R01,2026-08-07
+C00377,Enterprise,Gold,Ho Chi Minh City,R05,2024-12-04
+C00378,Consumer,Silver,Ho Chi Minh City,R05,2024-12-21
+C00379,Consumer,Silver,Bac Ninh,R01,2023-09-11
+C00380,SMB,Gold,Ho Chi Minh City,R05,2023-11-04
+C00381,Consumer,Silver,Ho Chi Minh City,R05,2025-04-24
+C00382,Enterprise,Platinum,Hanoi,R01,2022-03-10
+C00383,SMB,Silver,Bac Ninh,R01,2023-02-23
+C00384,Consumer,Silver,Hanoi,R01,2024-11-24
+C00385,Consumer,Silver,Hanoi,R01,2025-01-04
+C00386,Enterprise,Platinum,Binh Duong,R05,2022-06-12
+C00387,SMB,Silver,An Giang,R06,2025-10-21
+C00388,Enterprise,Platinum,Ha Nam,R01,2024-08-15
+C00389,Consumer,Silver,Ho Chi Minh City,R05,2023-02-24
+C00390,SMB,Platinum,Bac Ninh,R01,2025-08-19
+C00391,SMB,Silver,Dong Nai,R05,2026-10-14
+C00392,Consumer,Silver,Binh Duong,R05,2024-01-18
+C00393,Consumer,Gold,Hai Phong,R02,2023-05-15
+C00394,SMB,Platinum,Bac Ninh,R01,2023-06-13
+C00395,Consumer,Silver,Binh Duong,R05,2024-11-11
+C00396,Consumer,Gold,Can Tho,R06,2022-03-25
+C00397,SMB,Silver,Bac Ninh,R01,2024-05-02
+C00398,Consumer,Silver,Hanoi,R01,2022-02-13
+C00399,Consumer,Silver,Bac Ninh,R01,2022-03-10
+C00400,Consumer,Silver,Da Lat,R04,2024-01-29
+C00401,Consumer,Silver,Binh Duong,R05,2025-08-08
+C00402,Enterprise,Platinum,Dong Nai,R05,2026-04-08
+C00403,SMB,Silver,Ho Chi Minh City,R05,2022-06-04
+C00404,Consumer,Silver,Dong Nai,R05,2023-03-07
+C00405,Enterprise,Platinum,Dong Nai,R05,2024-01-14
+C00406,SMB,Gold,Ha Nam,R01,2024-10-09
+C00407,Consumer,Silver,Da Lat,R04,2026-10-08
+C00408,SMB,Platinum,Quang Ninh,R02,2025-04-22
+C00409,Consumer,Silver,Quang Ninh,R02,2024-08-07
+C00410,Enterprise,Gold,Kien Giang,R06,2022-04-18
+C00411,SMB,Silver,Dong Nai,R05,2022-05-23
+C00412,SMB,Silver,An Giang,R06,2022-09-28
+C00413,Consumer,Silver,Da Nang,R03,2025-03-11
+C00414,SMB,Silver,Buon Ma Thuot,R04,2023-08-08
+C00415,Consumer,Gold,Da Nang,R03,2023-03-02
+C00416,Consumer,Silver,Hanoi,R01,2025-03-28
+C00417,Consumer,Silver,Hanoi,R01,2025-12-09
+C00418,SMB,Silver,Buon Ma Thuot,R04,2024-02-14
+C00419,Consumer,Silver,Ha Nam,R01,2026-04-05
+C00420,Enterprise,Silver,Can Tho,R06,2025-07-19
+C00421,SMB,Silver,Bac Ninh,R01,2025-06-17
+C00422,Consumer,Silver,Bac Ninh,R01,2026-03-11
+C00423,Consumer,Silver,Ho Chi Minh City,R05,2022-11-21
+C00424,Consumer,Silver,Ha Nam,R01,2025-08-30
+C00425,Consumer,Silver,Kien Giang,R06,2026-08-17
+C00426,SMB,Gold,Dong Nai,R05,2026-10-17
+C00427,Consumer,Gold,Ha Nam,R01,2024-10-16
+C00428,SMB,Platinum,Binh Duong,R05,2025-08-23
+C00429,Consumer,Silver,Dong Nai,R05,2026-04-17
+C00430,SMB,Gold,Ho Chi Minh City,R05,2026-02-12
+C00431,Enterprise,Silver,Dong Nai,R05,2026-05-03
+C00432,SMB,Silver,Dong Nai,R05,2026-01-08
+C00433,SMB,Platinum,Ho Chi Minh City,R05,2023-11-04
+C00434,SMB,Gold,Quang Ninh,R02,2025-07-12
+C00435,Consumer,Gold,Binh Duong,R05,2023-12-26
+C00436,Consumer,Silver,Can Tho,R06,2025-11-15
+C00437,Consumer,Gold,Dong Nai,R05,2025-11-30
+C00438,Consumer,Silver,Ho Chi Minh City,R05,2026-07-07
+C00439,SMB,Silver,Da Nang,R03,2024-11-03
+C00440,SMB,Silver,Ho Chi Minh City,R05,2024-04-18
+C00441,SMB,Gold,Kien Giang,R06,2022-10-20
+C00442,Consumer,Platinum,Hanoi,R01,2025-01-30
+C00443,SMB,Gold,Bac Ninh,R01,2024-09-26
+C00444,Consumer,Gold,Da Lat,R04,2024-06-27
+C00445,Consumer,Gold,Da Nang,R03,2025-04-08
+C00446,SMB,Silver,Da Lat,R04,2026-02-10
+C00447,Enterprise,Silver,Hanoi,R01,2022-09-20
+C00448,Consumer,Silver,Quang Nam,R03,2024-01-31
+C00449,Consumer,Silver,Ho Chi Minh City,R05,2025-06-28
+C00450,Consumer,Gold,Ho Chi Minh City,R05,2025-12-16
+C00451,Consumer,Silver,Dong Nai,R05,2025-10-05
+C00452,SMB,Silver,Dong Nai,R05,2025-11-11
+C00453,SMB,Silver,Dong Nai,R05,2026-02-17
+C00454,Consumer,Silver,Dong Nai,R05,2026-08-24
+C00455,Consumer,Silver,Binh Duong,R05,2024-12-08
+C00456,Consumer,Gold,Buon Ma Thuot,R04,2023-03-16
+C00457,Enterprise,Platinum,Ho Chi Minh City,R05,2024-09-21
+C00458,Consumer,Silver,Bac Ninh,R01,2025-06-05
+C00459,SMB,Silver,Bac Ninh,R01,2022-06-27
+C00460,SMB,Gold,Pleiku,R04,2025-08-28
+C00461,Consumer,Silver,Ho Chi Minh City,R05,2024-08-17
+C00462,Consumer,Silver,Binh Duong,R05,2026-07-10
+C00463,Enterprise,Platinum,Hanoi,R01,2023-01-09
+C00464,Consumer,Silver,Ho Chi Minh City,R05,2026-05-19
+C00465,Consumer,Silver,Hanoi,R01,2024-03-01
+C00466,SMB,Silver,Binh Duong,R05,2024-10-08
+C00467,SMB,Gold,Binh Duong,R05,2025-03-10
+C00468,Enterprise,Platinum,Ho Chi Minh City,R05,2024-10-18
+C00469,Consumer,Silver,Binh Duong,R05,2026-05-14
+C00470,Consumer,Gold,Hai Phong,R02,2022-10-23
+C00471,Consumer,Silver,Da Nang,R03,2025-07-11
+C00472,Consumer,Gold,Ho Chi Minh City,R05,2026-09-16
+C00473,Consumer,Gold,Binh Duong,R05,2023-01-24
+C00474,Consumer,Silver,Nghe An,R03,2023-03-26
+C00475,Consumer,Silver,Hai Phong,R02,2024-04-17
+C00476,Consumer,Silver,Hanoi,R01,2025-07-02
+C00477,Consumer,Silver,Hanoi,R01,2026-08-19
+C00478,Consumer,Silver,Bac Ninh,R01,2025-11-04
+C00479,SMB,Gold,Thai Binh,R02,2025-11-01
+C00480,Consumer,Silver,Can Tho,R06,2024-02-18
+C00481,Consumer,Silver,Quang Nam,R03,2025-02-12
+C00482,Consumer,Gold,Ha Nam,R01,2023-01-08
+C00483,Consumer,Silver,Ha Nam,R01,2024-03-27
+C00484,Consumer,Gold,Quang Ninh,R02,2022-11-30
+C00485,Consumer,Silver,Dong Nai,R05,2022-02-17
+C00486,Consumer,Gold,Nghe An,R03,2026-02-19
+C00487,Consumer,Silver,Dong Nai,R05,2025-11-20
+C00488,Consumer,Silver,Ho Chi Minh City,R05,2024-06-19
+C00489,Consumer,Silver,Hanoi,R01,2022-01-26
+C00490,Consumer,Silver,Ho Chi Minh City,R05,2022-06-09
+C00491,SMB,Platinum,Kien Giang,R06,2022-07-17
+C00492,SMB,Silver,Quang Nam,R03,2025-06-18
+C00493,SMB,Silver,Hanoi,R01,2022-12-25
+C00494,Consumer,Silver,An Giang,R06,2023-03-18
+C00495,SMB,Gold,Ho Chi Minh City,R05,2026-02-27
+C00496,Consumer,Silver,Da Lat,R04,2026-03-26
+C00497,Consumer,Silver,Pleiku,R04,2025-09-08
+C00498,SMB,Silver,Ha Nam,R01,2023-07-01
+C00499,Consumer,Silver,Ho Chi Minh City,R05,2024-10-20
+C00500,Consumer,Silver,Hue,R03,2022-12-20
+C00501,SMB,Silver,Hanoi,R01,2026-02-22
+C00502,SMB,Silver,Dong Nai,R05,2022-05-30
+C00503,Enterprise,Gold,An Giang,R06,2025-08-06
+C00504,Consumer,Silver,Binh Duong,R05,2024-06-21
+C00505,Consumer,Silver,Bac Ninh,R01,2025-08-29
+C00506,SMB,Silver,Hanoi,R01,2024-03-06
+C00507,Consumer,Silver,Kien Giang,R06,2022-10-06
+C00508,SMB,Gold,An Giang,R06,2025-08-18
+C00509,Consumer,Gold,Da Lat,R04,2025-01-18
+C00510,Consumer,Silver,Ho Chi Minh City,R05,2024-03-30
+C00511,Consumer,Gold,Hue,R03,2023-10-20
+C00512,SMB,Gold,Nghe An,R03,2023-08-30
+C00513,Consumer,Silver,Hanoi,R01,2024-04-28
+C00514,Consumer,Silver,Hanoi,R01,2023-04-07
+C00515,Consumer,Silver,Ha Nam,R01,2023-05-14
+C00516,Consumer,Gold,Ho Chi Minh City,R05,2023-05-06
+C00517,Consumer,Gold,Hanoi,R01,2022-01-23
+C00518,SMB,Silver,Bac Ninh,R01,2026-06-25
+C00519,Consumer,Gold,Buon Ma Thuot,R04,2023-02-22
+C00520,SMB,Gold,Hanoi,R01,2022-10-19
+C00521,SMB,Gold,Hanoi,R01,2022-09-24
+C00522,Consumer,Silver,Buon Ma Thuot,R04,2026-10-10
+C00523,Consumer,Silver,Hai Phong,R02,2024-04-20
+C00524,Consumer,Silver,Dong Nai,R05,2023-07-31
+C00525,Consumer,Silver,Can Tho,R06,2023-12-14
+C00526,Consumer,Gold,Hanoi,R01,2022-06-05
+C00527,Enterprise,Gold,Can Tho,R06,2023-07-08
+C00528,Enterprise,Gold,An Giang,R06,2023-03-15
+C00529,SMB,Gold,Dong Nai,R05,2025-11-17
+C00530,Consumer,Gold,Binh Duong,R05,2022-04-14
+C00531,SMB,Gold,Ho Chi Minh City,R05,2024-01-21
+C00532,SMB,Gold,Ho Chi Minh City,R05,2025-10-25
+C00533,Consumer,Silver,Binh Duong,R05,2026-01-10
+C00534,SMB,Silver,Hanoi,R01,2024-06-23
+C00535,Consumer,Gold,Kien Giang,R06,2023-01-28
+C00536,Consumer,Silver,Dong Nai,R05,2023-08-18
+C00537,Consumer,Silver,Binh Duong,R05,2023-01-28
+C00538,Consumer,Silver,Thai Binh,R02,2025-03-13
+C00539,Consumer,Silver,Hanoi,R01,2023-06-01
+C00540,SMB,Gold,Da Nang,R03,2025-01-17
+C00541,Enterprise,Silver,Nghe An,R03,2025-03-02
+C00542,Consumer,Gold,Nghe An,R03,2026-07-16
+C00543,SMB,Gold,Hai Phong,R02,2023-10-16
+C00544,Enterprise,Platinum,Bac Ninh,R01,2026-08-23
+C00545,Consumer,Silver,Buon Ma Thuot,R04,2023-12-08
+C00546,Consumer,Silver,Quang Ninh,R02,2025-04-15
+C00547,Consumer,Gold,Kien Giang,R06,2025-03-13
+C00548,Consumer,Silver,Ha Nam,R01,2025-12-13
+C00549,SMB,Gold,Quang Ninh,R02,2024-04-07
+C00550,Consumer,Gold,Thai Binh,R02,2025-10-29
+C00551,Consumer,Gold,Pleiku,R04,2023-09-19
+C00552,Consumer,Silver,Nghe An,R03,2024-05-16
+C00553,Consumer,Silver,Ho Chi Minh City,R05,2024-05-31
+C00554,Enterprise,Gold,An Giang,R06,2025-05-27
+C00555,Consumer,Gold,Quang Ninh,R02,2024-12-26
+C00556,Consumer,Silver,Binh Duong,R05,2022-05-19
+C00557,Consumer,Silver,Hanoi,R01,2025-11-28
+C00558,Consumer,Silver,Hanoi,R01,2025-08-30
+C00559,Consumer,Silver,Nghe An,R03,2022-07-04
+C00560,Consumer,Silver,Hanoi,R01,2026-08-24
+C00561,Consumer,Silver,Binh Duong,R05,2025-03-11
+C00562,Consumer,Silver,Binh Duong,R05,2022-05-30
+C00563,SMB,Silver,Binh Duong,R05,2024-05-16
+C00564,SMB,Silver,Da Nang,R03,2026-01-14
+C00565,SMB,Silver,Ho Chi Minh City,R05,2023-05-09
+C00566,SMB,Gold,Hue,R03,2026-07-04
+C00567,SMB,Platinum,Hanoi,R01,2024-01-09
+C00568,Consumer,Platinum,Hanoi,R01,2023-02-03
+C00569,Consumer,Silver,Ho Chi Minh City,R05,2023-09-21
+C00570,Consumer,Silver,Can Tho,R06,2024-07-14
+C00571,Consumer,Silver,Ha Nam,R01,2025-04-28
+C00572,SMB,Silver,Pleiku,R04,2026-06-25
+C00573,Consumer,Silver,Ho Chi Minh City,R05,2022-12-10
+C00574,SMB,Silver,Binh Duong,R05,2026-08-21
+C00575,SMB,Platinum,Buon Ma Thuot,R04,2024-07-19
+C00576,Consumer,Gold,Binh Duong,R05,2022-08-14
+C00577,Enterprise,Gold,Ho Chi Minh City,R05,2026-06-23
+C00578,Consumer,Silver,Ho Chi Minh City,R05,2023-09-08
+C00579,SMB,Silver,Hanoi,R01,2024-12-30
+C00580,Consumer,Silver,An Giang,R06,2025-05-16
+C00581,Consumer,Silver,Bac Ninh,R01,2022-01-24
+C00582,Consumer,Silver,Binh Duong,R05,2023-01-26
+C00583,Consumer,Silver,Bac Ninh,R01,2025-04-25
+C00584,Consumer,Gold,Ha Nam,R01,2023-07-27
+C00585,Enterprise,Gold,Ha Nam,R01,2022-01-17
+C00586,SMB,Silver,Quang Nam,R03,2022-02-11
+C00587,Consumer,Silver,Quang Ninh,R02,2025-12-28
+C00588,Consumer,Silver,Bac Ninh,R01,2022-09-28
+C00589,Consumer,Gold,Da Nang,R03,2022-06-27
+C00590,Consumer,Gold,Hue,R03,2024-09-18
+C00591,Enterprise,Platinum,Ho Chi Minh City,R05,2022-07-29
+C00592,Consumer,Gold,Dong Nai,R05,2025-02-26
+C00593,Consumer,Silver,Binh Duong,R05,2024-08-17
+C00594,Consumer,Silver,Ha Nam,R01,2025-02-18
+C00595,Consumer,Silver,Thai Binh,R02,2024-05-17
+C00596,Consumer,Silver,An Giang,R06,2025-10-05
+C00597,SMB,Gold,Ha Nam,R01,2025-02-11
+C00598,SMB,Gold,Hue,R03,2024-01-03
+C00599,Enterprise,Silver,Can Tho,R06,2022-01-28
+C00600,SMB,Gold,Can Tho,R06,2023-04-28
+C00601,Consumer,Silver,Da Nang,R03,2022-08-20
+C00602,SMB,Gold,Dong Nai,R05,2022-01-28
+C00603,Enterprise,Gold,Hue,R03,2023-04-27
+C00604,SMB,Silver,Ho Chi Minh City,R05,2022-12-31
+C00605,Enterprise,Platinum,Bac Ninh,R01,2022-05-16
+C00606,SMB,Gold,Hanoi,R01,2023-07-06
+C00607,SMB,Silver,Dong Nai,R05,2024-06-12
+C00608,Consumer,Gold,Ha Nam,R01,2022-11-11
+C00609,SMB,Gold,Ho Chi Minh City,R05,2023-04-27
+C00610,Consumer,Silver,Thai Binh,R02,2022-02-05
+C00611,Consumer,Gold,Binh Duong,R05,2022-03-30
+C00612,SMB,Silver,Ho Chi Minh City,R05,2022-10-05
+C00613,Enterprise,Gold,Nghe An,R03,2024-03-09
+C00614,Enterprise,Gold,Ho Chi Minh City,R05,2025-03-20
+C00615,Consumer,Silver,Hanoi,R01,2025-10-22
+C00616,SMB,Gold,Da Nang,R03,2025-01-15
+C00617,SMB,Platinum,Bac Ninh,R01,2024-12-24
+C00618,Consumer,Silver,Binh Duong,R05,2026-07-09
+C00619,Consumer,Silver,Ho Chi Minh City,R05,2023-03-27
+C00620,Consumer,Platinum,Can Tho,R06,2025-11-08
+C00621,SMB,Gold,Ho Chi Minh City,R05,2026-07-11
+C00622,Consumer,Silver,Kien Giang,R06,2024-09-28
+C00623,Enterprise,Silver,Ha Nam,R01,2026-01-22
+C00624,Consumer,Gold,Kien Giang,R06,2022-08-31
+C00625,Enterprise,Gold,Pleiku,R04,2026-03-31
+C00626,Consumer,Silver,Quang Nam,R03,2024-09-22
+C00627,SMB,Gold,Da Lat,R04,2023-01-26
+C00628,Consumer,Gold,Quang Ninh,R02,2022-04-19
+C00629,Consumer,Gold,Quang Ninh,R02,2025-06-23
+C00630,SMB,Gold,Hanoi,R01,2024-01-31
+C00631,Enterprise,Gold,Bac Ninh,R01,2023-07-01
+C00632,SMB,Silver,Da Nang,R03,2023-11-20
+C00633,Consumer,Silver,Ho Chi Minh City,R05,2026-10-15
+C00634,Consumer,Silver,Dong Nai,R05,2024-01-25
+C00635,Consumer,Silver,Da Lat,R04,2022-05-19
+C00636,Consumer,Silver,Da Nang,R03,2023-05-09
+C00637,SMB,Gold,Da Nang,R03,2022-09-14
+C00638,SMB,Silver,Hanoi,R01,2025-04-24
+C00639,SMB,Gold,Dong Nai,R05,2025-11-12
+C00640,SMB,Silver,Hanoi,R01,2026-01-23
+C00641,SMB,Silver,Ho Chi Minh City,R05,2025-01-21
+C00642,SMB,Platinum,Ho Chi Minh City,R05,2025-09-17
+C00643,Consumer,Silver,Da Lat,R04,2024-01-07
+C00644,Consumer,Gold,Binh Duong,R05,2025-01-12
+C00645,SMB,Gold,Thai Binh,R02,2022-07-08
+C00646,SMB,Gold,Dong Nai,R05,2024-08-07
+C00647,Consumer,Gold,Ho Chi Minh City,R05,2024-09-10
+C00648,Consumer,Silver,Dong Nai,R05,2022-02-24
+C00649,SMB,Silver,Binh Duong,R05,2024-08-25
+C00650,Consumer,Silver,Binh Duong,R05,2025-06-29
+C00651,Consumer,Gold,Can Tho,R06,2023-10-11
+C00652,SMB,Gold,Nghe An,R03,2024-08-19
+C00653,SMB,Gold,Dong Nai,R05,2023-05-20
+C00654,Consumer,Gold,Binh Duong,R05,2023-04-23
+C00655,SMB,Silver,Da Nang,R03,2022-08-17
+C00656,Consumer,Silver,Kien Giang,R06,2023-08-02
+C00657,SMB,Gold,Nghe An,R03,2025-11-17
+C00658,Consumer,Silver,Pleiku,R04,2026-07-09
+C00659,Consumer,Silver,Bac Ninh,R01,2025-01-26
+C00660,Consumer,Platinum,Hanoi,R01,2025-01-06
+C00661,Consumer,Gold,Ho Chi Minh City,R05,2024-12-18
+C00662,SMB,Silver,Nghe An,R03,2024-04-19
+C00663,Consumer,Silver,Hue,R03,2024-01-17
+C00664,Consumer,Gold,Hanoi,R01,2024-12-31
+C00665,Consumer,Silver,Quang Nam,R03,2025-10-15
+C00666,SMB,Silver,Ho Chi Minh City,R05,2023-12-31
+C00667,SMB,Silver,Ho Chi Minh City,R05,2024-09-25
+C00668,Enterprise,Platinum,Hanoi,R01,2024-04-09
+C00669,Consumer,Gold,Pleiku,R04,2023-05-19
+C00670,Consumer,Silver,Hue,R03,2023-05-28
+C00671,Consumer,Silver,Ho Chi Minh City,R05,2022-05-19
+C00672,Consumer,Silver,Hue,R03,2024-02-15
+C00673,Enterprise,Gold,Hue,R03,2025-06-10
+C00674,SMB,Gold,Quang Nam,R03,2025-04-24
+C00675,Consumer,Silver,Binh Duong,R05,2026-10-05
+C00676,Consumer,Silver,Nghe An,R03,2022-03-12
+C00677,Enterprise,Gold,Nghe An,R03,2025-09-03
+C00678,Consumer,Silver,Ho Chi Minh City,R05,2025-11-03
+C00679,Consumer,Silver,Dong Nai,R05,2024-02-09
+C00680,Consumer,Silver,Quang Ninh,R02,2023-05-15
+C00681,Consumer,Silver,Ho Chi Minh City,R05,2023-09-22
+C00682,Consumer,Silver,Binh Duong,R05,2025-04-19
+C00683,Consumer,Silver,Ha Nam,R01,2026-03-01
+C00684,Consumer,Gold,Dong Nai,R05,2025-02-07
+C00685,SMB,Platinum,Quang Ninh,R02,2024-06-26
+C00686,Consumer,Gold,Ho Chi Minh City,R05,2025-02-25
+C00687,Consumer,Silver,Hanoi,R01,2022-05-05
+C00688,Enterprise,Gold,Ho Chi Minh City,R05,2024-12-08
+C00689,SMB,Silver,Ha Nam,R01,2022-03-16
+C00690,Consumer,Silver,Quang Nam,R03,2026-08-19
+C00691,Consumer,Silver,An Giang,R06,2026-04-18
+C00692,SMB,Silver,Quang Nam,R03,2024-06-15
+C00693,Consumer,Gold,Dong Nai,R05,2023-10-22
+C00694,Consumer,Silver,Kien Giang,R06,2025-07-15
+C00695,Enterprise,Gold,Ho Chi Minh City,R05,2025-01-29
+C00696,Consumer,Silver,Bac Ninh,R01,2025-05-29
+C00697,SMB,Gold,Dong Nai,R05,2024-06-28
+C00698,Consumer,Silver,Ha Nam,R01,2023-02-21
+C00699,SMB,Silver,Hue,R03,2022-05-10
+C00700,Consumer,Silver,Binh Duong,R05,2023-05-15
+C00701,Consumer,Silver,Dong Nai,R05,2024-07-22
+C00702,Consumer,Silver,Buon Ma Thuot,R04,2024-01-18
+C00703,Consumer,Silver,Quang Nam,R03,2024-06-12
+C00704,SMB,Silver,Ho Chi Minh City,R05,2023-05-05
+C00705,Consumer,Silver,Dong Nai,R05,2026-07-13
+C00706,Consumer,Silver,Da Nang,R03,2023-10-09
+C00707,SMB,Platinum,Ho Chi Minh City,R05,2026-02-01
+C00708,SMB,Gold,Hanoi,R01,2023-11-21
+C00709,Consumer,Silver,Hanoi,R01,2024-02-22
+C00710,Consumer,Gold,Binh Duong,R05,2024-12-01
+C00711,Enterprise,Gold,Can Tho,R06,2023-04-10
+C00712,SMB,Gold,Bac Ninh,R01,2023-01-23
+C00713,SMB,Silver,Bac Ninh,R01,2023-10-31
+C00714,Enterprise,Silver,Bac Ninh,R01,2025-11-19
+C00715,SMB,Gold,Dong Nai,R05,2022-09-13
+C00716,Consumer,Silver,Bac Ninh,R01,2024-02-11
+C00717,Consumer,Silver,Quang Nam,R03,2025-03-31
+C00718,Consumer,Silver,Kien Giang,R06,2025-05-30
+C00719,SMB,Silver,Hanoi,R01,2024-02-06
+C00720,Enterprise,Silver,Da Lat,R04,2022-05-24
+C00721,Consumer,Platinum,Nghe An,R03,2022-01-29
+C00722,Consumer,Gold,Ho Chi Minh City,R05,2024-04-09
+C00723,Consumer,Silver,Hai Phong,R02,2025-11-29
+C00724,Enterprise,Gold,Hue,R03,2022-02-19
+C00725,Consumer,Silver,Hanoi,R01,2026-04-15
+C00726,Consumer,Gold,Binh Duong,R05,2025-04-07
+C00727,Consumer,Silver,Dong Nai,R05,2022-01-15
+C00728,Consumer,Silver,Bac Ninh,R01,2023-08-30
+C00729,Consumer,Platinum,Da Nang,R03,2023-01-24
+C00730,Consumer,Silver,Ho Chi Minh City,R05,2026-08-02
+C00731,Consumer,Silver,Ha Nam,R01,2024-09-05
+C00732,Consumer,Gold,Hai Phong,R02,2023-07-26
+C00733,Consumer,Silver,Pleiku,R04,2023-05-06
+C00734,Consumer,Gold,Thai Binh,R02,2024-09-21
+C00735,Consumer,Silver,Hanoi,R01,2022-01-09
+C00736,SMB,Silver,Quang Nam,R03,2023-03-31
+C00737,Consumer,Silver,Bac Ninh,R01,2022-10-19
+C00738,Consumer,Gold,Buon Ma Thuot,R04,2024-12-29
+C00739,Consumer,Silver,Binh Duong,R05,2025-03-26
+C00740,Consumer,Silver,Pleiku,R04,2024-04-03
+C00741,Consumer,Gold,Hanoi,R01,2022-09-05
+C00742,Consumer,Gold,Dong Nai,R05,2023-10-16
+C00743,SMB,Platinum,Bac Ninh,R01,2026-01-26
+C00744,Consumer,Silver,Ho Chi Minh City,R05,2022-12-26
+C00745,Consumer,Silver,Thai Binh,R02,2022-10-16
+C00746,Consumer,Silver,Dong Nai,R05,2022-07-16
+C00747,Consumer,Silver,Hanoi,R01,2025-12-11
+C00748,Consumer,Silver,Hanoi,R01,2022-07-31
+C00749,SMB,Gold,Hue,R03,2024-10-22
+C00750,SMB,Gold,Bac Ninh,R01,2026-10-29
+C00751,Consumer,Silver,Ha Nam,R01,2025-02-06
+C00752,Consumer,Gold,Binh Duong,R05,2023-12-29
+C00753,Consumer,Silver,Binh Duong,R05,2022-12-31
+C00754,Consumer,Silver,Hanoi,R01,2022-01-04
+C00755,SMB,Gold,Binh Duong,R05,2022-10-02
+C00756,Consumer,Silver,Dong Nai,R05,2026-08-08
+C00757,Consumer,Gold,Binh Duong,R05,2022-09-11
+C00758,Enterprise,Silver,Binh Duong,R05,2022-02-05
+C00759,Consumer,Silver,Ho Chi Minh City,R05,2025-12-10
+C00760,Consumer,Silver,Da Lat,R04,2024-01-09
+C00761,SMB,Gold,Ho Chi Minh City,R05,2023-09-22
+C00762,Consumer,Gold,Can Tho,R06,2025-06-19
+C00763,Consumer,Gold,Hanoi,R01,2024-07-11
+C00764,Consumer,Gold,Thai Binh,R02,2026-06-02
+C00765,Enterprise,Platinum,Bac Ninh,R01,2024-04-04
+C00766,Consumer,Gold,Kien Giang,R06,2025-06-11
+C00767,Consumer,Silver,Quang Nam,R03,2026-03-31
+C00768,Consumer,Gold,Binh Duong,R05,2024-03-28
+C00769,Consumer,Gold,Binh Duong,R05,2023-05-17
+C00770,SMB,Silver,Can Tho,R06,2026-09-15
+C00771,Consumer,Silver,Bac Ninh,R01,2023-02-05
+C00772,Consumer,Silver,Dong Nai,R05,2022-03-11
+C00773,Consumer,Silver,Dong Nai,R05,2024-10-16
+C00774,SMB,Silver,Bac Ninh,R01,2026-10-07
+C00775,Consumer,Silver,Dong Nai,R05,2022-06-02
+C00776,SMB,Silver,Thai Binh,R02,2026-02-07
+C00777,Consumer,Silver,Binh Duong,R05,2026-01-04
+C00778,Consumer,Silver,Hue,R03,2026-06-27
+C00779,SMB,Gold,Hanoi,R01,2024-01-14
+C00780,SMB,Gold,Hanoi,R01,2023-03-26
+C00781,Consumer,Gold,Ha Nam,R01,2024-06-22
+C00782,Enterprise,Gold,Hanoi,R01,2022-09-09
+C00783,Consumer,Gold,Binh Duong,R05,2026-01-26
+C00784,Consumer,Gold,Thai Binh,R02,2025-03-16
+C00785,Enterprise,Platinum,Hanoi,R01,2024-05-02
+C00786,Consumer,Silver,Dong Nai,R05,2024-06-28
+C00787,SMB,Gold,Binh Duong,R05,2025-06-10
+C00788,Consumer,Silver,Buon Ma Thuot,R04,2024-07-11
+C00789,SMB,Silver,Can Tho,R06,2026-01-21
+C00790,Consumer,Gold,Quang Nam,R03,2026-06-20
+C00791,Consumer,Silver,Dong Nai,R05,2026-08-03
+C00792,Consumer,Silver,Ha Nam,R01,2024-12-29
+C00793,Consumer,Gold,Dong Nai,R05,2025-08-02
+C00794,Consumer,Silver,Can Tho,R06,2023-07-03
+C00795,Consumer,Silver,Dong Nai,R05,2022-03-09
+C00796,Consumer,Gold,Buon Ma Thuot,R04,2023-12-07
+C00797,Consumer,Silver,Ho Chi Minh City,R05,2026-03-18
+C00798,Consumer,Gold,Thai Binh,R02,2022-08-24
+C00799,SMB,Silver,Binh Duong,R05,2024-08-20
+C00800,SMB,Silver,Binh Duong,R05,2022-12-06
+C00801,SMB,Silver,Kien Giang,R06,2024-01-28
+C00802,Consumer,Silver,Da Nang,R03,2022-09-10
+C00803,SMB,Gold,Bac Ninh,R01,2025-07-20
+C00804,Consumer,Silver,Dong Nai,R05,2025-11-30
+C00805,Consumer,Silver,Bac Ninh,R01,2025-08-30
+C00806,Consumer,Silver,Bac Ninh,R01,2025-05-28
+C00807,SMB,Platinum,Quang Ninh,R02,2023-02-19
+C00808,Consumer,Silver,Dong Nai,R05,2024-07-24
+C00809,Consumer,Silver,Hanoi,R01,2022-07-04
+C00810,Enterprise,Platinum,Ha Nam,R01,2023-10-23
+C00811,Consumer,Gold,Ha Nam,R01,2024-06-11
+C00812,Consumer,Silver,Dong Nai,R05,2025-03-25
+C00813,Enterprise,Gold,Binh Duong,R05,2022-06-20
+C00814,Consumer,Gold,Bac Ninh,R01,2025-12-04
+C00815,Consumer,Silver,Bac Ninh,R01,2024-03-20
+C00816,SMB,Silver,Buon Ma Thuot,R04,2026-04-04
+C00817,SMB,Silver,Thai Binh,R02,2024-07-19
+C00818,Consumer,Silver,Binh Duong,R05,2024-08-22
+C00819,SMB,Gold,Quang Nam,R03,2025-05-06
+C00820,Consumer,Silver,Can Tho,R06,2025-12-17
+C00821,Consumer,Silver,Thai Binh,R02,2022-10-06
+C00822,Consumer,Silver,Binh Duong,R05,2024-06-20
+C00823,Consumer,Silver,Ha Nam,R01,2022-02-22
+C00824,SMB,Silver,Can Tho,R06,2024-04-17
+C00825,SMB,Silver,An Giang,R06,2025-12-06
+C00826,Consumer,Gold,Binh Duong,R05,2026-03-07
+C00827,Consumer,Silver,Quang Nam,R03,2023-05-16
+C00828,Consumer,Silver,Hanoi,R01,2023-11-13
+C00829,SMB,Silver,Binh Duong,R05,2024-08-30
+C00830,Consumer,Silver,Ho Chi Minh City,R05,2023-11-30
+C00831,Consumer,Silver,Bac Ninh,R01,2022-11-11
+C00832,Consumer,Silver,Da Nang,R03,2023-06-22
+C00833,Consumer,Silver,Hue,R03,2023-12-14
+C00834,SMB,Gold,Binh Duong,R05,2024-07-03
+C00835,SMB,Gold,Ho Chi Minh City,R05,2026-06-13
+C00836,Consumer,Gold,Dong Nai,R05,2024-08-19
+C00837,SMB,Platinum,Dong Nai,R05,2023-11-14
+C00838,Enterprise,Gold,Hanoi,R01,2025-03-11
+C00839,Consumer,Silver,Hai Phong,R02,2025-09-25
+C00840,Consumer,Silver,Ha Nam,R01,2024-01-30
+C00841,Consumer,Platinum,Ho Chi Minh City,R05,2024-05-13
+C00842,SMB,Silver,Nghe An,R03,2023-01-20
+C00843,Consumer,Gold,Hue,R03,2026-03-06
+C00844,Consumer,Silver,Bac Ninh,R01,2026-03-10
+C00845,Consumer,Gold,Hanoi,R01,2022-11-05
+C00846,SMB,Silver,Binh Duong,R05,2023-09-03
+C00847,Consumer,Silver,Hanoi,R01,2023-04-25
+C00848,SMB,Silver,Bac Ninh,R01,2026-06-17
+C00849,Consumer,Silver,Binh Duong,R05,2022-04-26
+C00850,Enterprise,Gold,Hai Phong,R02,2023-01-01
+C00851,Consumer,Gold,Hue,R03,2023-07-10
+C00852,Consumer,Silver,Quang Nam,R03,2024-09-14
+C00853,SMB,Silver,Dong Nai,R05,2023-03-16
+C00854,Enterprise,Gold,Hai Phong,R02,2024-08-04
+C00855,Consumer,Silver,Dong Nai,R05,2025-08-11
+C00856,Consumer,Silver,Kien Giang,R06,2026-01-01
+C00857,SMB,Gold,Dong Nai,R05,2022-06-24
+C00858,SMB,Gold,Nghe An,R03,2022-09-02
+C00859,Consumer,Gold,Binh Duong,R05,2022-06-17
+C00860,Consumer,Gold,Nghe An,R03,2026-05-25
+C00861,SMB,Silver,Quang Nam,R03,2025-02-24
+C00862,SMB,Silver,Pleiku,R04,2024-07-26
+C00863,SMB,Silver,Hai Phong,R02,2025-10-27
+C00864,Consumer,Silver,Bac Ninh,R01,2024-10-30
+C00865,Consumer,Silver,Nghe An,R03,2023-02-20
+C00866,Enterprise,Silver,Ha Nam,R01,2024-06-18
+C00867,SMB,Silver,Hue,R03,2025-05-25
+C00868,SMB,Gold,Buon Ma Thuot,R04,2022-03-05
+C00869,Consumer,Silver,Kien Giang,R06,2024-12-05
+C00870,Consumer,Silver,Hanoi,R01,2024-05-26
+C00871,SMB,Gold,Ho Chi Minh City,R05,2022-05-03
+C00872,Consumer,Silver,Quang Nam,R03,2023-04-10
+C00873,Enterprise,Silver,Ha Nam,R01,2024-03-02
+C00874,Consumer,Silver,Hanoi,R01,2023-08-28
+C00875,SMB,Silver,Bac Ninh,R01,2023-05-27
+C00876,SMB,Silver,Hanoi,R01,2025-02-19
+C00877,Consumer,Gold,Bac Ninh,R01,2023-12-15
+C00878,Consumer,Silver,Da Nang,R03,2024-05-27
+C00879,Consumer,Silver,Pleiku,R04,2025-11-09
+C00880,Consumer,Silver,Bac Ninh,R01,2022-06-14
+C00881,Consumer,Silver,Hanoi,R01,2023-09-27
+C00882,Consumer,Silver,Hanoi,R01,2022-05-09
+C00883,Enterprise,Gold,Da Lat,R04,2026-06-24
+C00884,Consumer,Silver,Hai Phong,R02,2022-11-24
+C00885,Consumer,Silver,Buon Ma Thuot,R04,2025-12-17
+C00886,Consumer,Silver,Hanoi,R01,2022-12-03
+C00887,Consumer,Gold,Ha Nam,R01,2023-07-26
+C00888,Consumer,Gold,An Giang,R06,2024-12-09
+C00889,Consumer,Silver,Hanoi,R01,2026-01-06
+C00890,SMB,Gold,Ha Nam,R01,2022-11-10
+C00891,Consumer,Gold,Hanoi,R01,2023-01-11
+C00892,Enterprise,Gold,An Giang,R06,2026-04-05
+C00893,Consumer,Silver,Ho Chi Minh City,R05,2023-07-22
+C00894,Consumer,Platinum,Dong Nai,R05,2023-01-06
+C00895,SMB,Gold,Kien Giang,R06,2025-08-04
+C00896,SMB,Gold,Ha Nam,R01,2022-06-10
+C00897,Consumer,Silver,Can Tho,R06,2026-03-10
+C00898,Consumer,Gold,Hanoi,R01,2026-03-25
+C00899,Consumer,Gold,Dong Nai,R05,2026-02-19
+C00900,Consumer,Gold,Nghe An,R03,2023-06-05
+C00901,Consumer,Silver,Da Nang,R03,2022-07-21
+C00902,Consumer,Platinum,Kien Giang,R06,2024-01-21
+C00903,Consumer,Silver,Ha Nam,R01,2023-08-14
+C00904,Consumer,Gold,An Giang,R06,2026-08-19
+C00905,Enterprise,Gold,Quang Ninh,R02,2025-01-19
+C00906,SMB,Gold,Ho Chi Minh City,R05,2026-07-24
+C00907,Consumer,Silver,Can Tho,R06,2025-08-17
+C00908,Consumer,Gold,Hanoi,R01,2025-06-15
+C00909,Consumer,Silver,Can Tho,R06,2022-07-17
+C00910,Consumer,Silver,Da Lat,R04,2022-05-02
+C00911,SMB,Platinum,Binh Duong,R05,2022-03-24
+C00912,SMB,Gold,Ha Nam,R01,2024-11-12
+C00913,Enterprise,Silver,Buon Ma Thuot,R04,2022-12-22
+C00914,Enterprise,Gold,Dong Nai,R05,2026-10-11
+C00915,Enterprise,Platinum,Da Nang,R03,2022-08-23
+C00916,Enterprise,Platinum,Ha Nam,R01,2026-07-29
+C00917,Consumer,Silver,Hanoi,R01,2025-03-23
+C00918,Consumer,Silver,Ho Chi Minh City,R05,2022-07-06
+C00919,Consumer,Silver,Hanoi,R01,2022-04-14
+C00920,Consumer,Silver,Dong Nai,R05,2023-11-30
+C00921,Consumer,Silver,Can Tho,R06,2023-08-21
+C00922,SMB,Gold,Bac Ninh,R01,2023-07-11
+C00923,Consumer,Silver,Bac Ninh,R01,2024-07-21
+C00924,Consumer,Silver,Dong Nai,R05,2022-08-17
+C00925,Consumer,Gold,Bac Ninh,R01,2022-08-17
+C00926,Consumer,Platinum,Ho Chi Minh City,R05,2025-05-10
+C00927,Consumer,Silver,Binh Duong,R05,2026-10-13
+C00928,SMB,Silver,Ho Chi Minh City,R05,2023-04-29
+C00929,Consumer,Platinum,Thai Binh,R02,2026-07-02
+C00930,SMB,Gold,Dong Nai,R05,2023-09-01
+C00931,Consumer,Silver,Ho Chi Minh City,R05,2023-08-16
+C00932,Consumer,Silver,Ha Nam,R01,2022-06-09
+C00933,Consumer,Silver,Buon Ma Thuot,R04,2024-01-17
+C00934,SMB,Silver,Binh Duong,R05,2024-05-28
+C00935,SMB,Silver,Binh Duong,R05,2025-03-16
+C00936,Consumer,Gold,Hue,R03,2022-10-07
+C00937,Enterprise,Gold,Quang Ninh,R02,2022-11-29
+C00938,Consumer,Silver,Hanoi,R01,2024-02-02
+C00939,SMB,Gold,Ha Nam,R01,2022-05-03
+C00940,Consumer,Platinum,Ha Nam,R01,2022-09-10
+C00941,Consumer,Gold,Kien Giang,R06,2025-01-14
+C00942,SMB,Gold,Bac Ninh,R01,2026-08-10
+C00943,Consumer,Silver,Binh Duong,R05,2024-10-07
+C00944,Consumer,Gold,Bac Ninh,R01,2022-09-13
+C00945,Consumer,Silver,Thai Binh,R02,2026-10-15
+C00946,Consumer,Silver,Quang Nam,R03,2024-07-09
+C00947,SMB,Gold,Quang Ninh,R02,2025-06-18
+C00948,SMB,Silver,Binh Duong,R05,2022-12-14
+C00949,SMB,Platinum,An Giang,R06,2024-10-17
+C00950,Consumer,Silver,Binh Duong,R05,2022-05-15
+C00951,Consumer,Silver,Ha Nam,R01,2025-01-08
+C00952,Consumer,Platinum,Binh Duong,R05,2022-12-23
+C00953,Consumer,Silver,Ha Nam,R01,2026-05-24
+C00954,Consumer,Silver,Kien Giang,R06,2022-04-07
+C00955,Enterprise,Silver,Hue,R03,2025-02-25
+C00956,SMB,Silver,Thai Binh,R02,2022-09-03
+C00957,SMB,Silver,Hanoi,R01,2025-04-27
+C00958,Consumer,Gold,Ha Nam,R01,2024-05-20
+C00959,Consumer,Silver,Hanoi,R01,2026-09-03
+C00960,Consumer,Silver,An Giang,R06,2025-02-23
+C00961,Consumer,Silver,Ho Chi Minh City,R05,2023-10-19
+C00962,Consumer,Silver,An Giang,R06,2022-06-04
+C00963,Consumer,Silver,Bac Ninh,R01,2024-11-16
+C00964,Consumer,Gold,Dong Nai,R05,2024-02-17
+C00965,Enterprise,Gold,Hanoi,R01,2022-04-03
+C00966,Consumer,Gold,Da Lat,R04,2024-10-22
+C00967,Enterprise,Gold,Thai Binh,R02,2023-01-06
+C00968,Consumer,Silver,Quang Ninh,R02,2023-02-18
+C00969,Consumer,Silver,Pleiku,R04,2022-01-16
+C00970,Consumer,Silver,Ha Nam,R01,2023-10-19
+C00971,Consumer,Silver,Da Nang,R03,2023-01-21
+C00972,Consumer,Silver,Dong Nai,R05,2022-05-07
+C00973,Consumer,Silver,Hanoi,R01,2024-02-06
+C00974,Enterprise,Gold,Kien Giang,R06,2023-01-24
+C00975,Consumer,Gold,Hue,R03,2022-08-25
+C00976,Consumer,Gold,Dong Nai,R05,2024-04-03
+C00977,Consumer,Silver,Dong Nai,R05,2022-04-22
+C00978,Consumer,Silver,Ho Chi Minh City,R05,2026-10-14
+C00979,Consumer,Silver,Binh Duong,R05,2024-04-10
+C00980,Consumer,Gold,Binh Duong,R05,2026-10-24
+C00981,Enterprise,Silver,Ho Chi Minh City,R05,2026-04-04
+C00982,SMB,Gold,Bac Ninh,R01,2026-09-25
+C00983,SMB,Silver,Ha Nam,R01,2024-08-15
+C00984,Consumer,Gold,Ho Chi Minh City,R05,2024-01-17
+C00985,Consumer,Silver,Ha Nam,R01,2025-06-23
+C00986,Enterprise,Silver,Ha Nam,R01,2022-05-23
+C00987,Consumer,Gold,Bac Ninh,R01,2026-01-22
+C00988,Consumer,Silver,Pleiku,R04,2023-07-25
+C00989,Consumer,Silver,Bac Ninh,R01,2022-01-14
+C00990,SMB,Gold,Ho Chi Minh City,R05,2023-02-24
+C00991,SMB,Platinum,Binh Duong,R05,2023-03-04
+C00992,SMB,Silver,Dong Nai,R05,2022-01-25
+C00993,SMB,Gold,Hai Phong,R02,2025-03-25
+C00994,Consumer,Gold,Da Lat,R04,2022-06-17
+C00995,Enterprise,Gold,Da Lat,R04,2026-02-02
+C00996,Consumer,Silver,Nghe An,R03,2024-03-10
+C00997,SMB,Gold,Binh Duong,R05,2025-06-20
+C00998,Consumer,Silver,Bac Ninh,R01,2023-08-23
+C00999,Enterprise,Silver,An Giang,R06,2022-08-21
+C01000,Consumer,Silver,Ha Nam,R01,2022-11-15

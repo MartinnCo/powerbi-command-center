@@ -1,0 +1,9 @@
+# Python
+.venv/
+__pycache__/
+# Power BI Desktop: local files, never commit
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+# Windows
+Thumbs.db
+desktop.ini

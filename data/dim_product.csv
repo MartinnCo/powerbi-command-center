@@ -1,0 +1,151 @@
+﻿product_id,product_name,category,sub_category,list_price,unit_cost,supplier_name
+P0001,Nova Smartphone 01,Electronics,Smartphone,13694000.0,11021400.0,Indochina Goods
+P0002,Aero Laptop 02,Electronics,Laptop,13524000.0,10194200.0,Sunrise Distribution
+P0003,Lumen Audio 03,Electronics,Audio,521000.0,438600.0,Delta Electronics VN
+P0004,Vertex Smart Home 04,Electronics,Smart Home,602000.0,459100.0,Hanoi Digital Co.
+P0005,Orbit Accessories 05,Electronics,Accessories,204000.0,144900.0,Mekong Trading
+P0006,Pulse Smartphone 06,Electronics,Smartphone,3286000.0,2579800.0,Indochina Goods
+P0007,Zen Laptop 07,Electronics,Laptop,19874000.0,14495600.0,Delta Electronics VN
+P0008,Atlas Audio 08,Electronics,Audio,390000.0,312400.0,Pacific Beauty
+P0009,Flux Smart Home 09,Electronics,Smart Home,700000.0,537400.0,Lotus Home JSC
+P0010,Echo Accessories 10,Electronics,Accessories,1152000.0,820700.0,VietStyle Garment
+P0011,Nova Smartphone 11,Electronics,Smartphone,22338000.0,15863900.0,OfficeOne Vietnam
+P0012,Aero Laptop 12,Electronics,Laptop,18246000.0,12891000.0,ProSport Asia
+P0013,Lumen Audio 13,Electronics,Audio,1386000.0,909200.0,Delta Electronics VN
+P0014,Vertex Smart Home 14,Electronics,Smart Home,1589000.0,1226500.0,ProSport Asia
+P0015,Orbit Accessories 15,Electronics,Accessories,234000.0,156300.0,GreenFarm Foods
+P0016,Pulse Smartphone 16,Electronics,Smartphone,17125000.0,14188100.0,Lotus Home JSC
+P0017,Zen Laptop 17,Electronics,Laptop,25701000.0,18813300.0,OfficeOne Vietnam
+P0018,Atlas Audio 18,Electronics,Audio,1266000.0,928400.0,Indochina Goods
+P0019,Flux Smart Home 19,Electronics,Smart Home,736000.0,536300.0,Saigon Tech Supply
+P0020,Echo Accessories 20,Electronics,Accessories,1309000.0,891200.0,OfficeOne Vietnam
+P0021,Nova Smartphone 21,Electronics,Smartphone,9571000.0,7383500.0,ProSport Asia
+P0022,Aero Laptop 22,Electronics,Laptop,28992000.0,20414700.0,Delta Electronics VN
+P0023,Lumen Audio 23,Electronics,Audio,5219000.0,3872400.0,Pacific Beauty
+P0024,Vertex Smart Home 24,Electronics,Smart Home,4598000.0,3596700.0,Delta Electronics VN
+P0025,Orbit Accessories 25,Electronics,Accessories,155000.0,121200.0,Mekong Trading
+P0026,Pulse Smartphone 26,Electronics,Smartphone,15987000.0,11483000.0,Hanoi Digital Co.
+P0027,Zen Laptop 27,Electronics,Laptop,23892000.0,18239600.0,Sunrise Distribution
+P0028,Atlas Audio 28,Electronics,Audio,973000.0,722600.0,Mekong Trading
+P0029,Flux Smart Home 29,Electronics,Smart Home,1154000.0,797700.0,Hanoi Digital Co.
+P0030,Echo Accessories 30,Electronics,Accessories,301000.0,225100.0,Saigon Tech Supply
+P0031,Nova Men 01,Fashion,Men,754000.0,422500.0,Indochina Goods
+P0032,Aero Women 02,Fashion,Women,424000.0,211200.0,Pacific Beauty
+P0033,Lumen Shoes 03,Fashion,Shoes,1167000.0,659800.0,Pacific Beauty
+P0034,Vertex Bags 04,Fashion,Bags,2014000.0,1078000.0,GreenFarm Foods
+P0035,Orbit Men 05,Fashion,Men,851000.0,416900.0,OfficeOne Vietnam
+P0036,Pulse Women 06,Fashion,Women,199000.0,105900.0,Mekong Trading
+P0037,Zen Shoes 07,Fashion,Shoes,1576000.0,918300.0,Hanoi Digital Co.
+P0038,Atlas Bags 08,Fashion,Bags,372000.0,188400.0,Mekong Trading
+P0039,Flux Men 09,Fashion,Men,863000.0,387100.0,GreenFarm Foods
+P0040,Echo Women 10,Fashion,Women,344000.0,170800.0,Sunrise Distribution
+P0041,Nova Shoes 11,Fashion,Shoes,724000.0,334300.0,VietStyle Garment
+P0042,Aero Bags 12,Fashion,Bags,196000.0,95200.0,Sunrise Distribution
+P0043,Lumen Men 13,Fashion,Men,1163000.0,594800.0,Pacific Beauty
+P0044,Vertex Women 14,Fashion,Women,371000.0,175000.0,GreenFarm Foods
+P0045,Orbit Shoes 15,Fashion,Shoes,1312000.0,681900.0,Lotus Home JSC
+P0046,Pulse Bags 16,Fashion,Bags,319000.0,187500.0,Delta Electronics VN
+P0047,Zen Men 17,Fashion,Men,1711000.0,965600.0,GreenFarm Foods
+P0048,Atlas Women 18,Fashion,Women,2178000.0,1063400.0,Pacific Beauty
+P0049,Flux Shoes 19,Fashion,Shoes,1819000.0,928000.0,Pacific Beauty
+P0050,Echo Bags 20,Fashion,Bags,230000.0,112800.0,Indochina Goods
+P0051,Nova Men 21,Fashion,Men,578000.0,321500.0,GreenFarm Foods
+P0052,Aero Women 22,Fashion,Women,1173000.0,611000.0,Sunrise Distribution
+P0053,Lumen Shoes 23,Fashion,Shoes,499000.0,263800.0,Hanoi Digital Co.
+P0054,Vertex Bags 24,Fashion,Bags,159000.0,82900.0,GreenFarm Foods
+P0055,Orbit Men 25,Fashion,Men,1667000.0,947100.0,Mekong Trading
+P0056,Pulse Women 26,Fashion,Women,450000.0,246700.0,Delta Electronics VN
+P0057,Zen Shoes 27,Fashion,Shoes,165000.0,85300.0,GreenFarm Foods
+P0058,Atlas Bags 28,Fashion,Bags,308000.0,154000.0,Pacific Beauty
+P0059,Flux Kitchen 01,Home & Living,Kitchen,1187000.0,773200.0,Saigon Tech Supply
+P0060,Echo Furniture 02,Home & Living,Furniture,2667000.0,1865200.0,Lotus Home JSC
+P0061,Nova Decor 03,Home & Living,Decor,371000.0,239000.0,OfficeOne Vietnam
+P0062,Aero Appliances 04,Home & Living,Appliances,1016000.0,678400.0,GreenFarm Foods
+P0063,Lumen Kitchen 05,Home & Living,Kitchen,186000.0,132500.0,Mekong Trading
+P0064,Vertex Furniture 06,Home & Living,Furniture,5010000.0,3302800.0,Mekong Trading
+P0065,Orbit Decor 07,Home & Living,Decor,1315000.0,899100.0,Hanoi Digital Co.
+P0066,Pulse Appliances 08,Home & Living,Appliances,1856000.0,1282500.0,ProSport Asia
+P0067,Zen Kitchen 09,Home & Living,Kitchen,503000.0,346100.0,ProSport Asia
+P0068,Atlas Furniture 10,Home & Living,Furniture,13744000.0,9912600.0,Pacific Beauty
+P0069,Flux Decor 11,Home & Living,Decor,1974000.0,1389800.0,OfficeOne Vietnam
+P0070,Echo Appliances 12,Home & Living,Appliances,3977000.0,2484100.0,Delta Electronics VN
+P0071,Nova Kitchen 13,Home & Living,Kitchen,2876000.0,1944500.0,OfficeOne Vietnam
+P0072,Aero Furniture 14,Home & Living,Furniture,7977000.0,5432200.0,Sunrise Distribution
+P0073,Lumen Decor 15,Home & Living,Decor,813000.0,622600.0,Pacific Beauty
+P0074,Vertex Appliances 16,Home & Living,Appliances,7425000.0,4203800.0,Indochina Goods
+P0075,Orbit Kitchen 17,Home & Living,Kitchen,224000.0,160900.0,Indochina Goods
+P0076,Pulse Furniture 18,Home & Living,Furniture,1807000.0,1388200.0,Pacific Beauty
+P0077,Zen Decor 19,Home & Living,Decor,523000.0,334300.0,Sunrise Distribution
+P0078,Atlas Appliances 20,Home & Living,Appliances,3633000.0,2367800.0,VietStyle Garment
+P0079,Flux Kitchen 21,Home & Living,Kitchen,2123000.0,1526200.0,Sunrise Distribution
+P0080,Echo Furniture 22,Home & Living,Furniture,2405000.0,1542100.0,Hanoi Digital Co.
+P0081,Nova Decor 23,Home & Living,Decor,137000.0,84400.0,Saigon Tech Supply
+P0082,Aero Appliances 24,Home & Living,Appliances,6465000.0,4215600.0,OfficeOne Vietnam
+P0083,Lumen Skincare 01,Beauty,Skincare,146000.0,74800.0,OfficeOne Vietnam
+P0084,Vertex Makeup 02,Beauty,Makeup,1140000.0,581900.0,Mekong Trading
+P0085,Orbit Fragrance 03,Beauty,Fragrance,510000.0,219900.0,GreenFarm Foods
+P0086,Pulse Skincare 04,Beauty,Skincare,218000.0,111700.0,GreenFarm Foods
+P0087,Zen Makeup 05,Beauty,Makeup,151000.0,80000.0,VietStyle Garment
+P0088,Atlas Fragrance 06,Beauty,Fragrance,215000.0,104100.0,OfficeOne Vietnam
+P0089,Flux Skincare 07,Beauty,Skincare,352000.0,174300.0,Delta Electronics VN
+P0090,Echo Makeup 08,Beauty,Makeup,1992000.0,854800.0,Mekong Trading
+P0091,Nova Fragrance 09,Beauty,Fragrance,212000.0,98100.0,Lotus Home JSC
+P0092,Aero Skincare 10,Beauty,Skincare,2779000.0,1418600.0,VietStyle Garment
+P0093,Lumen Makeup 11,Beauty,Makeup,1267000.0,595400.0,OfficeOne Vietnam
+P0094,Vertex Fragrance 12,Beauty,Fragrance,209000.0,101800.0,Saigon Tech Supply
+P0095,Orbit Skincare 13,Beauty,Skincare,1962000.0,962500.0,ProSport Asia
+P0096,Pulse Makeup 14,Beauty,Makeup,1492000.0,610200.0,ProSport Asia
+P0097,Zen Fragrance 15,Beauty,Fragrance,556000.0,264300.0,GreenFarm Foods
+P0098,Atlas Skincare 16,Beauty,Skincare,280000.0,158700.0,OfficeOne Vietnam
+P0099,Flux Makeup 17,Beauty,Makeup,128000.0,52100.0,ProSport Asia
+P0100,Echo Fragrance 18,Beauty,Fragrance,359000.0,184600.0,Delta Electronics VN
+P0101,Nova Skincare 19,Beauty,Skincare,219000.0,101200.0,Saigon Tech Supply
+P0102,Aero Makeup 20,Beauty,Makeup,151000.0,69000.0,Sunrise Distribution
+P0103,Lumen Snacks 01,Grocery,Snacks,138000.0,116800.0,Indochina Goods
+P0104,Vertex Beverages 02,Grocery,Beverages,700000.0,553900.0,VietStyle Garment
+P0105,Orbit Fresh 03,Grocery,Fresh,76000.0,63600.0,Indochina Goods
+P0106,Pulse Household 04,Grocery,Household,161000.0,121500.0,OfficeOne Vietnam
+P0107,Zen Snacks 05,Grocery,Snacks,437000.0,327600.0,Saigon Tech Supply
+P0108,Atlas Beverages 06,Grocery,Beverages,795000.0,655200.0,Delta Electronics VN
+P0109,Flux Fresh 07,Grocery,Fresh,424000.0,353400.0,Hanoi Digital Co.
+P0110,Echo Household 08,Grocery,Household,34000.0,25900.0,Mekong Trading
+P0111,Nova Snacks 09,Grocery,Snacks,500000.0,409600.0,ProSport Asia
+P0112,Aero Beverages 10,Grocery,Beverages,31000.0,26400.0,OfficeOne Vietnam
+P0113,Lumen Fresh 11,Grocery,Fresh,226000.0,176600.0,Saigon Tech Supply
+P0114,Vertex Household 12,Grocery,Household,50000.0,39900.0,Sunrise Distribution
+P0115,Orbit Snacks 13,Grocery,Snacks,61000.0,41100.0,Sunrise Distribution
+P0116,Pulse Beverages 14,Grocery,Beverages,40000.0,30000.0,ProSport Asia
+P0117,Zen Fresh 15,Grocery,Fresh,38000.0,27200.0,GreenFarm Foods
+P0118,Atlas Household 16,Grocery,Household,113000.0,97400.0,Delta Electronics VN
+P0119,Flux Snacks 17,Grocery,Snacks,208000.0,158900.0,VietStyle Garment
+P0120,Echo Beverages 18,Grocery,Beverages,141000.0,106200.0,OfficeOne Vietnam
+P0121,Nova Fitness 01,Sports,Fitness,8901000.0,5078200.0,OfficeOne Vietnam
+P0122,Aero Outdoor 02,Sports,Outdoor,251000.0,149500.0,Saigon Tech Supply
+P0123,Lumen Cycling 03,Sports,Cycling,4002000.0,2630000.0,Saigon Tech Supply
+P0124,Vertex Fitness 04,Sports,Fitness,1263000.0,773300.0,ProSport Asia
+P0125,Orbit Outdoor 05,Sports,Outdoor,432000.0,279100.0,Pacific Beauty
+P0126,Pulse Cycling 06,Sports,Cycling,13152000.0,8103300.0,ProSport Asia
+P0127,Zen Fitness 07,Sports,Fitness,4943000.0,3259000.0,ProSport Asia
+P0128,Atlas Outdoor 08,Sports,Outdoor,1431000.0,681800.0,Delta Electronics VN
+P0129,Flux Cycling 09,Sports,Cycling,2252000.0,1518900.0,Sunrise Distribution
+P0130,Echo Fitness 10,Sports,Fitness,191000.0,103600.0,GreenFarm Foods
+P0131,Nova Outdoor 11,Sports,Outdoor,4676000.0,2781100.0,Indochina Goods
+P0132,Aero Cycling 12,Sports,Cycling,13284000.0,9140100.0,Hanoi Digital Co.
+P0133,Lumen Fitness 13,Sports,Fitness,1045000.0,604600.0,OfficeOne Vietnam
+P0134,Vertex Outdoor 14,Sports,Outdoor,162000.0,101800.0,Saigon Tech Supply
+P0135,Orbit Cycling 15,Sports,Cycling,5603000.0,3406400.0,Sunrise Distribution
+P0136,Pulse Stationery 01,Office & B2B Supplies,Stationery,91000.0,71500.0,Hanoi Digital Co.
+P0137,Zen Printing 02,Office & B2B Supplies,Printing,154000.0,120500.0,Lotus Home JSC
+P0138,Atlas IT Supplies 03,Office & B2B Supplies,IT Supplies,1957000.0,1431200.0,Indochina Goods
+P0139,Flux Stationery 04,Office & B2B Supplies,Stationery,602000.0,424400.0,GreenFarm Foods
+P0140,Echo Printing 05,Office & B2B Supplies,Printing,69000.0,51300.0,Mekong Trading
+P0141,Nova IT Supplies 06,Office & B2B Supplies,IT Supplies,64000.0,45200.0,Mekong Trading
+P0142,Aero Stationery 07,Office & B2B Supplies,Stationery,4773000.0,3250200.0,OfficeOne Vietnam
+P0143,Lumen Printing 08,Office & B2B Supplies,Printing,513000.0,345800.0,OfficeOne Vietnam
+P0144,Vertex IT Supplies 09,Office & B2B Supplies,IT Supplies,669000.0,478600.0,Mekong Trading
+P0145,Orbit Stationery 10,Office & B2B Supplies,Stationery,5421000.0,4083900.0,Lotus Home JSC
+P0146,Pulse Printing 11,Office & B2B Supplies,Printing,838000.0,631800.0,Pacific Beauty
+P0147,Zen IT Supplies 12,Office & B2B Supplies,IT Supplies,395000.0,281600.0,Sunrise Distribution
+P0148,Atlas Stationery 13,Office & B2B Supplies,Stationery,580000.0,460300.0,Hanoi Digital Co.
+P0149,Flux Printing 14,Office & B2B Supplies,Printing,845000.0,600200.0,Pacific Beauty
+P0150,Echo IT Supplies 15,Office & B2B Supplies,IT Supplies,127000.0,95200.0,OfficeOne Vietnam

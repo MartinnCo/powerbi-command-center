@@ -1,0 +1,946 @@
+{
+  "report": "CommandCenter",
+  "version": "0.4",
+  "brief": "docs/brief.md",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "gutter": 16,
+    "sidebarWidth": 280,
+    "contentX": 312,
+    "contentWidth": 1576
+  },
+  "theme": "themes/futuristic_theme.json",
+  "syncSlicers": [
+    "Year",
+    "Region",
+    "Segment"
+  ],
+  "pages": [
+    {
+      "name": "p1_executive",
+      "displayName": "Executive Command Center",
+      "visuals": [
+        {
+          "id": "p1_sidebar_bg",
+          "visualType": "shape",
+          "title": null,
+          "position": {
+            "x": 0,
+            "y": 0,
+            "width": 280,
+            "height": 1080
+          },
+          "fields": {},
+          "role": "sidebar background"
+        },
+        {
+          "id": "p1_sidebar_brand",
+          "visualType": "textbox",
+          "title": null,
+          "position": {
+            "x": 24,
+            "y": 24,
+            "width": 232,
+            "height": 72
+          },
+          "fields": {},
+          "text": "Command Center"
+        },
+        {
+          "id": "p1_sidebar_nav",
+          "visualType": "pageNavigator",
+          "title": null,
+          "position": {
+            "x": 24,
+            "y": 120,
+            "width": 232,
+            "height": 192
+          },
+          "fields": {},
+          "note": "[MISSING/ASSUMED] visualType name to confirm from a Desktop template"
+        },
+        {
+          "id": "p1_slicer_year",
+          "visualType": "slicer",
+          "title": "Year",
+          "position": {
+            "x": 24,
+            "y": 328,
+            "width": 232,
+            "height": 88
+          },
+          "fields": {
+            "Values": [
+              "dim_date[year]"
+            ]
+          },
+          "style": "dropdown"
+        },
+        {
+          "id": "p1_slicer_region",
+          "visualType": "slicer",
+          "title": "Region",
+          "position": {
+            "x": 24,
+            "y": 432,
+            "width": 232,
+            "height": 88
+          },
+          "fields": {
+            "Values": [
+              "dim_region[region_name]"
+            ]
+          },
+          "style": "dropdown"
+        },
+        {
+          "id": "p1_slicer_segment",
+          "visualType": "slicer",
+          "title": "Segment",
+          "position": {
+            "x": 24,
+            "y": 536,
+            "width": 232,
+            "height": 88
+          },
+          "fields": {
+            "Values": [
+              "dim_customer[segment]"
+            ]
+          },
+          "style": "dropdown"
+        },
+        {
+          "id": "p1_title",
+          "visualType": "textbox",
+          "title": null,
+          "position": {
+            "x": 312,
+            "y": 16,
+            "width": 1576,
+            "height": 56
+          },
+          "fields": {},
+          "text": "Executive Command Center"
+        },
+        {
+          "id": "p1_kpi_net_revenue",
+          "visualType": "cardVisual",
+          "title": "Net Revenue",
+          "position": {
+            "x": 312,
+            "y": 88,
+            "width": 302,
+            "height": 140
+          },
+          "fields": {
+            "Data": [
+              "_Measures[Net Revenue]"
+            ],
+            "ReferenceLabels": [
+              "_Measures[Net Revenue YoY %]"
+            ]
+          },
+          "answers": [
+            "Q1.1"
+          ],
+          "sparkline": "dim_date[year_month]",
+          "note": "Data role generated; reference label (YoY) and sparkline are set by hand in Desktop: [MISSING/ASSUMED] role names"
+        },
+        {
+          "id": "p1_kpi_gross_margin",
+          "visualType": "cardVisual",
+          "title": "Gross Margin %",
+          "position": {
+            "x": 630,
+            "y": 88,
+            "width": 302,
+            "height": 140
+          },
+          "fields": {
+            "Data": [
+              "_Measures[Gross Margin %]"
+            ],
+            "ReferenceLabels": [
+              "_Measures[Gross Margin % YoY pp]"
+            ]
+          },
+          "answers": [
+            "Q1.1"
+          ],
+          "sparkline": "dim_date[year_month]",
+          "note": "Data role generated; reference label (YoY) and sparkline are set by hand in Desktop: [MISSING/ASSUMED] role names"
+        },
+        {
+          "id": "p1_kpi_total_orders",
+          "visualType": "cardVisual",
+          "title": "Total Orders",
+          "position": {
+            "x": 948,
+            "y": 88,
+            "width": 302,
+            "height": 140
+          },
+          "fields": {
+            "Data": [
+              "_Measures[Total Orders]"
+            ],
+            "ReferenceLabels": [
+              "_Measures[Total Orders YoY %]"
+            ]
+          },
+          "answers": [
+            "Q1.1"
+          ],
+          "sparkline": "dim_date[year_month]",
+          "note": "Data role generated; reference label (YoY) and sparkline are set by hand in Desktop: [MISSING/ASSUMED] role names"
+        },
+        {
+          "id": "p1_kpi_otd",
+          "visualType": "cardVisual",
+          "title": "On-Time Delivery %",
+          "position": {
+            "x": 1266,
+            "y": 88,
+            "width": 302,
+            "height": 140
+          },
+          "fields": {
+            "Data": [
+              "_Measures[On-Time Delivery %]"
+            ],
+            "ReferenceLabels": [
+              "_Measures[On-Time Delivery % YoY pp]"
+            ]
+          },
+          "answers": [
+            "Q1.1"
+          ],
+          "sparkline": "dim_date[year_month]",
+          "note": "Data role generated; reference label (YoY) and sparkline are set by hand in Desktop: [MISSING/ASSUMED] role names"
+        },
+        {
+          "id": "p1_kpi_aov",
+          "visualType": "cardVisual",
+          "title": "AOV",
+          "position": {
+            "x": 1584,
+            "y": 88,
+            "width": 304,
+            "height": 140
+          },
+          "fields": {
+            "Data": [
+              "_Measures[AOV]"
+            ],
+            "ReferenceLabels": [
+              "_Measures[AOV YoY %]"
+            ]
+          },
+          "answers": [
+            "Q1.1"
+          ],
+          "sparkline": "dim_date[year_month]",
+          "note": "Data role generated; reference label (YoY) and sparkline are set by hand in Desktop: [MISSING/ASSUMED] role names"
+        },
+        {
+          "id": "p1_combo_revenue_profit",
+          "visualType": "lineClusteredColumnComboChart",
+          "title": "Net Revenue & Gross Profit vs Prior Year",
+          "position": {
+            "x": 312,
+            "y": 244,
+            "width": 780,
+            "height": 396
+          },
+          "fields": {
+            "Category": [
+              "dim_date[year_month]"
+            ],
+            "Y2": [
+              "_Measures[Net Revenue PY]"
+            ],
+            "Y": [
+              "_Measures[Net Revenue]",
+              "_Measures[Gross Profit]"
+            ]
+          },
+          "answers": [
+            "Q1.2"
+          ],
+          "accent": true
+        },
+        {
+          "id": "p1_bar_region",
+          "visualType": "clusteredBarChart",
+          "title": "Net Revenue by Region",
+          "position": {
+            "x": 1108,
+            "y": 244,
+            "width": 780,
+            "height": 396
+          },
+          "fields": {
+            "Category": [
+              "dim_region[region_name]"
+            ],
+            "Y": [
+              "_Measures[Net Revenue]"
+            ],
+            "Tooltips": [
+              "_Measures[Net Revenue YoY %]"
+            ]
+          },
+          "answers": [
+            "Q1.5"
+          ],
+          "gradient": true,
+          "dataLabels": true
+        },
+        {
+          "id": "p1_bar_top5_category",
+          "visualType": "clusteredBarChart",
+          "title": "Top 5 Categories by Net Revenue",
+          "position": {
+            "x": 312,
+            "y": 656,
+            "width": 780,
+            "height": 392
+          },
+          "fields": {
+            "Category": [
+              "dim_product[category]"
+            ],
+            "Y": [
+              "_Measures[Net Revenue]"
+            ]
+          },
+          "answers": [
+            "Q1.4"
+          ],
+          "topN": {
+            "n": 5,
+            "by": "_Measures[Net Revenue]"
+          },
+          "gradient": true,
+          "dataLabels": true
+        },
+        {
+          "id": "p1_donut_channel",
+          "visualType": "donutChart",
+          "title": "Revenue Share by Channel",
+          "position": {
+            "x": 1108,
+            "y": 656,
+            "width": 780,
+            "height": 392
+          },
+          "fields": {
+            "Category": [
+              "fact_orders[channel]"
+            ],
+            "Y": [
+              "_Measures[Net Revenue]"
+            ]
+          },
+          "answers": [
+            "Q1.3"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "p2_sales_customer",
+      "displayName": "Sales & Customer Intelligence",
+      "visuals": [
+        {
+          "id": "p2_sidebar_bg",
+          "visualType": "shape",
+          "title": null,
+          "position": {
+            "x": 0,
+            "y": 0,
+            "width": 280,
+            "height": 1080
+          },
+          "fields": {},
+          "role": "sidebar background"
+        },
+        {
+          "id": "p2_sidebar_brand",
+          "visualType": "textbox",
+          "title": null,
+          "position": {
+            "x": 24,
+            "y": 24,
+            "width": 232,
+            "height": 72
+          },
+          "fields": {},
+          "text": "Command Center"
+        },
+        {
+          "id": "p2_sidebar_nav",
+          "visualType": "pageNavigator",
+          "title": null,
+          "position": {
+            "x": 24,
+            "y": 120,
+            "width": 232,
+            "height": 192
+          },
+          "fields": {},
+          "note": "[MISSING/ASSUMED] visualType name to confirm from a Desktop template"
+        },
+        {
+          "id": "p2_slicer_year",
+          "visualType": "slicer",
+          "title": "Year",
+          "position": {
+            "x": 24,
+            "y": 328,
+            "width": 232,
+            "height": 88
+          },
+          "fields": {
+            "Values": [
+              "dim_date[year]"
+            ]
+          },
+          "style": "dropdown"
+        },
+        {
+          "id": "p2_slicer_region",
+          "visualType": "slicer",
+          "title": "Region",
+          "position": {
+            "x": 24,
+            "y": 432,
+            "width": 232,
+            "height": 88
+          },
+          "fields": {
+            "Values": [
+              "dim_region[region_name]"
+            ]
+          },
+          "style": "dropdown"
+        },
+        {
+          "id": "p2_slicer_segment",
+          "visualType": "slicer",
+          "title": "Segment",
+          "position": {
+            "x": 24,
+            "y": 536,
+            "width": 232,
+            "height": 88
+          },
+          "fields": {
+            "Values": [
+              "dim_customer[segment]"
+            ]
+          },
+          "style": "dropdown"
+        },
+        {
+          "id": "p2_title",
+          "visualType": "textbox",
+          "title": null,
+          "position": {
+            "x": 312,
+            "y": 16,
+            "width": 1576,
+            "height": 56
+          },
+          "fields": {},
+          "text": "Sales & Customer Intelligence"
+        },
+        {
+          "id": "p2_kpi_net_revenue",
+          "visualType": "cardVisual",
+          "title": "Net Revenue",
+          "fields": {
+            "Data": [
+              "_Measures[Net Revenue]"
+            ]
+          },
+          "position": {
+            "x": 312,
+            "y": 88,
+            "width": 302,
+            "height": 140
+          }
+        },
+        {
+          "id": "p2_kpi_active_customers",
+          "visualType": "cardVisual",
+          "title": "Active Customers",
+          "fields": {
+            "Data": [
+              "_Measures[Active Customers]"
+            ]
+          },
+          "position": {
+            "x": 630,
+            "y": 88,
+            "width": 302,
+            "height": 140
+          }
+        },
+        {
+          "id": "p2_kpi_aov",
+          "visualType": "cardVisual",
+          "title": "AOV",
+          "fields": {
+            "Data": [
+              "_Measures[AOV]"
+            ]
+          },
+          "position": {
+            "x": 948,
+            "y": 88,
+            "width": 302,
+            "height": 140
+          }
+        },
+        {
+          "id": "p2_kpi_avg_rating",
+          "visualType": "cardVisual",
+          "title": "Avg Rating",
+          "fields": {
+            "Data": [
+              "_Measures[Avg Rating]"
+            ]
+          },
+          "position": {
+            "x": 1266,
+            "y": 88,
+            "width": 302,
+            "height": 140
+          }
+        },
+        {
+          "id": "p2_kpi_discount_rate",
+          "visualType": "cardVisual",
+          "title": "Discount Rate %",
+          "fields": {
+            "Data": [
+              "_Measures[Discount Rate %]"
+            ]
+          },
+          "position": {
+            "x": 1584,
+            "y": 88,
+            "width": 304,
+            "height": 140
+          }
+        },
+        {
+          "id": "p2_heatmap_weekday_channel",
+          "visualType": "pivotTable",
+          "title": "Net Revenue Heatmap: Weekday x Channel",
+          "position": {
+            "x": 312,
+            "y": 244,
+            "width": 780,
+            "height": 396
+          },
+          "fields": {
+            "Rows": [
+              "dim_date[day_of_week]"
+            ],
+            "Columns": [
+              "fact_orders[channel]"
+            ],
+            "Values": [
+              "_Measures[Net Revenue]"
+            ]
+          },
+          "answers": [
+            "Q2.2"
+          ],
+          "conditionalFormatting": "background color scale",
+          "heatmap": true
+        },
+        {
+          "id": "p2_scatter_discount_margin",
+          "visualType": "scatterChart",
+          "title": "Discount Rate vs Gross Margin by Category",
+          "position": {
+            "x": 1108,
+            "y": 244,
+            "width": 780,
+            "height": 396
+          },
+          "fields": {
+            "Category": [
+              "dim_product[category]"
+            ],
+            "X": [
+              "_Measures[Discount Rate %]"
+            ],
+            "Y": [
+              "_Measures[Gross Margin %]"
+            ],
+            "Size": [
+              "_Measures[Net Revenue]"
+            ]
+          },
+          "answers": [
+            "Q2.3"
+          ],
+          "accent": true
+        },
+        {
+          "id": "p2_matrix_segment_tier",
+          "visualType": "pivotTable",
+          "title": "Segment & Tier Performance",
+          "position": {
+            "x": 312,
+            "y": 656,
+            "width": 780,
+            "height": 392
+          },
+          "fields": {
+            "Rows": [
+              "dim_customer[segment]",
+              "dim_customer[tier]"
+            ],
+            "Values": [
+              "_Measures[Net Revenue]",
+              "_Measures[Gross Margin %]",
+              "_Measures[Total Orders]",
+              "_Measures[AOV]",
+              "_Measures[Return Rate %]",
+              "_Measures[Avg Rating]"
+            ]
+          },
+          "answers": [
+            "Q2.4"
+          ],
+          "conditionalFormatting": "data bars on Net Revenue",
+          "hideRowSubtotals": true
+        },
+        {
+          "id": "p2_combo_customers_aov",
+          "visualType": "lineClusteredColumnComboChart",
+          "title": "Monthly Active Customers & AOV",
+          "position": {
+            "x": 1108,
+            "y": 656,
+            "width": 780,
+            "height": 392
+          },
+          "fields": {
+            "Category": [
+              "dim_date[year_month]"
+            ],
+            "Y": [
+              "_Measures[Active Customers]"
+            ],
+            "Y2": [
+              "_Measures[AOV]"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "p3_logistics_sla",
+      "displayName": "Logistics & SLA Performance",
+      "visuals": [
+        {
+          "id": "p3_sidebar_bg",
+          "visualType": "shape",
+          "title": null,
+          "position": {
+            "x": 0,
+            "y": 0,
+            "width": 280,
+            "height": 1080
+          },
+          "fields": {},
+          "role": "sidebar background"
+        },
+        {
+          "id": "p3_sidebar_brand",
+          "visualType": "textbox",
+          "title": null,
+          "position": {
+            "x": 24,
+            "y": 24,
+            "width": 232,
+            "height": 72
+          },
+          "fields": {},
+          "text": "Command Center"
+        },
+        {
+          "id": "p3_sidebar_nav",
+          "visualType": "pageNavigator",
+          "title": null,
+          "position": {
+            "x": 24,
+            "y": 120,
+            "width": 232,
+            "height": 192
+          },
+          "fields": {},
+          "note": "[MISSING/ASSUMED] visualType name to confirm from a Desktop template"
+        },
+        {
+          "id": "p3_slicer_year",
+          "visualType": "slicer",
+          "title": "Year",
+          "position": {
+            "x": 24,
+            "y": 328,
+            "width": 232,
+            "height": 88
+          },
+          "fields": {
+            "Values": [
+              "dim_date[year]"
+            ]
+          },
+          "style": "dropdown"
+        },
+        {
+          "id": "p3_slicer_region",
+          "visualType": "slicer",
+          "title": "Region",
+          "position": {
+            "x": 24,
+            "y": 432,
+            "width": 232,
+            "height": 88
+          },
+          "fields": {
+            "Values": [
+              "dim_region[region_name]"
+            ]
+          },
+          "style": "dropdown"
+        },
+        {
+          "id": "p3_slicer_segment",
+          "visualType": "slicer",
+          "title": "Segment",
+          "position": {
+            "x": 24,
+            "y": 536,
+            "width": 232,
+            "height": 88
+          },
+          "fields": {
+            "Values": [
+              "dim_customer[segment]"
+            ]
+          },
+          "style": "dropdown"
+        },
+        {
+          "id": "p3_title",
+          "visualType": "textbox",
+          "title": null,
+          "position": {
+            "x": 312,
+            "y": 16,
+            "width": 1576,
+            "height": 56
+          },
+          "fields": {},
+          "text": "Logistics & SLA Performance"
+        },
+        {
+          "id": "p3_kpi_otd",
+          "visualType": "cardVisual",
+          "title": "On-Time Delivery %",
+          "position": {
+            "x": 312,
+            "y": 88,
+            "width": 382,
+            "height": 140
+          },
+          "fields": {
+            "Data": [
+              "_Measures[On-Time Delivery %]"
+            ],
+            "ReferenceLabels": [
+              "_Measures[On-Time Delivery % YoY pp]"
+            ]
+          },
+          "answers": [
+            "Q3.1"
+          ],
+          "sparkline": "dim_date[year_month]",
+          "note": "Data role generated; reference label (YoY) and sparkline are set by hand in Desktop: [MISSING/ASSUMED] role names"
+        },
+        {
+          "id": "p3_kpi_avg_hours",
+          "visualType": "cardVisual",
+          "title": "Avg Delivery Hours",
+          "position": {
+            "x": 710,
+            "y": 88,
+            "width": 382,
+            "height": 140
+          },
+          "fields": {
+            "Data": [
+              "_Measures[Avg Delivery Hours]"
+            ]
+          },
+          "answers": [
+            "Q3.1"
+          ],
+          "sparkline": "dim_date[year_month]",
+          "note": "Data role generated; reference label (YoY) and sparkline are set by hand in Desktop: [MISSING/ASSUMED] role names"
+        },
+        {
+          "id": "p3_kpi_late_rate",
+          "visualType": "cardVisual",
+          "title": "Late Rate %",
+          "position": {
+            "x": 1108,
+            "y": 88,
+            "width": 382,
+            "height": 140
+          },
+          "fields": {
+            "Data": [
+              "_Measures[Late Rate %]"
+            ]
+          },
+          "answers": [
+            "Q3.1"
+          ],
+          "sparkline": "dim_date[year_month]",
+          "note": "Data role generated; reference label (YoY) and sparkline are set by hand in Desktop: [MISSING/ASSUMED] role names"
+        },
+        {
+          "id": "p3_kpi_return_rate",
+          "visualType": "cardVisual",
+          "title": "Return Rate %",
+          "position": {
+            "x": 1506,
+            "y": 88,
+            "width": 382,
+            "height": 140
+          },
+          "fields": {
+            "Data": [
+              "_Measures[Return Rate %]"
+            ]
+          },
+          "answers": [
+            "Q3.1"
+          ],
+          "sparkline": "dim_date[year_month]",
+          "note": "Data role generated; reference label (YoY) and sparkline are set by hand in Desktop: [MISSING/ASSUMED] role names"
+        },
+        {
+          "id": "p3_gauge_sla",
+          "visualType": "gauge",
+          "title": "Avg Delivery Hours vs Target SLA",
+          "position": {
+            "x": 312,
+            "y": 244,
+            "width": 780,
+            "height": 396
+          },
+          "fields": {
+            "Y": [
+              "_Measures[Avg Delivery Hours]"
+            ],
+            "TargetValue": [
+              "_Measures[Target SLA Hours]"
+            ]
+          },
+          "answers": [
+            "Q3.2"
+          ]
+        },
+        {
+          "id": "p3_bullet_hub_sla",
+          "visualType": "clusteredBarChart",
+          "title": "Avg Delivery Hours vs Target by Hub",
+          "position": {
+            "x": 1108,
+            "y": 244,
+            "width": 780,
+            "height": 396
+          },
+          "fields": {
+            "Category": [
+              "dim_region[hub_name]"
+            ],
+            "Y": [
+              "_Measures[Avg Delivery Hours]",
+              "_Measures[Target SLA Hours]"
+            ]
+          },
+          "answers": [
+            "Q3.2"
+          ],
+          "accent": true
+        },
+        {
+          "id": "p3_bar_late_return_region",
+          "visualType": "clusteredBarChart",
+          "title": "Late & Return Rate by Region",
+          "position": {
+            "x": 312,
+            "y": 656,
+            "width": 780,
+            "height": 392
+          },
+          "fields": {
+            "Category": [
+              "dim_region[region_name]"
+            ],
+            "Y": [
+              "_Measures[Late Rate %]",
+              "_Measures[Return Rate %]"
+            ]
+          },
+          "answers": [
+            "Q3.3"
+          ],
+          "dataLabels": true
+        },
+        {
+          "id": "p3_line_weekly_delivery",
+          "visualType": "lineChart",
+          "title": "Weekly Delivery Hours: Actual vs Target",
+          "position": {
+            "x": 1108,
+            "y": 656,
+            "width": 780,
+            "height": 392
+          },
+          "fields": {
+            "Category": [
+              "dim_date[week_start]"
+            ],
+            "Y": [
+              "_Measures[Avg Delivery Hours]",
+              "_Measures[Target SLA Hours]"
+            ]
+          },
+          "answers": [
+            "Q3.4"
+          ]
+        }
+      ]
+    }
+  ],
+  "openItems": [
+    "Role names confirmed from Desktop-written examples (data-goblin pbir-format, visualContainer 2.7.0): cardVisual Data, combo Y/Y2, gauge Y/TargetValue, scatter Category/X/Y/Size, pivotTable Rows/Columns/Values, slicer Values",
+    "[MISSING/ASSUMED] conditional colour (FillRule) on bars, scatter and heatmap; confirm in Desktop Visual QA",
+    "Deferred: KPI YoY reference labels and sparklines (no Desktop-written example yet)",
+    "Visuals whose id ends in _bg are background layers; check_layout.py skips overlap checks for them"
+  ]
+}

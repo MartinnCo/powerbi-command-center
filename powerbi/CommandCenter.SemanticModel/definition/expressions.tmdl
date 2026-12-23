@@ -1,0 +1,4 @@
+/// Full path of the folder that holds the CSV files, ending with a backslash.
+expression DataFolder = "C:\path\to\dashboard-project\data\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 35a0396f-3db7-4645-950e-223f081ea534
+

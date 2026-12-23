@@ -1,0 +1,50 @@
+table dim_region
+	lineageTag: fbe2455f-5662-4371-8849-4a1b1bf9953e
+
+	column region_id
+		dataType: string
+		lineageTag: fcddcc38-0d6e-47d4-a82c-125c7cdecf15
+		summarizeBy: none
+		sourceColumn: region_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column region_name
+		dataType: string
+		lineageTag: 3c3c0a50-e581-4df3-bba4-19d44316bd91
+		summarizeBy: none
+		sourceColumn: region_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column hub_name
+		dataType: string
+		lineageTag: 96000770-cc0d-4241-b073-ad71bb1f95b6
+		summarizeBy: none
+		sourceColumn: hub_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column target_sla_hours
+		dataType: int64
+		formatString: 0
+		lineageTag: c385eb59-7de9-4453-be1a-af9f8ae9254d
+		summarizeBy: none
+		sourceColumn: target_sla_hours
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_region = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_region.csv"),[Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"region_id", type text}, {"region_name", type text}, {"hub_name", type text}, {"target_sla_hours", Int64.Type}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

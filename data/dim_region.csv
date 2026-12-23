@@ -1,0 +1,7 @@
+﻿region_id,region_name,hub_name,target_sla_hours
+R01,North,Hanoi Hub,48
+R02,Northeast,Hai Phong Hub,60
+R03,Central Coast,Da Nang Hub,72
+R04,Central Highlands,Buon Ma Thuot Hub,96
+R05,South,Ho Chi Minh City Hub,48
+R06,Mekong Delta,Can Tho Hub,72
