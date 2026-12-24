@@ -80,6 +80,25 @@ Options: `python scripts\generate_data.py --seed 7 --orders 20000 --out .\data`
 
 Full instructions: [`docs/user-guide.md`](docs/user-guide.md).
 
+## Start a new project with this kit
+
+Run this first, right after you download or clone the repository. It needs only Windows PowerShell
+(no Python), shows what this PC has and what is missing, and asks before it installs anything:
+
+```powershell
+cd "C:\path\to\your\repo"
+powershell -ExecutionPolicy Bypass -File tools\check_env.ps1
+```
+
+When it ends with "All required tools are present", unlock the playbook and hand it to Claude:
+
+```powershell
+pip install cryptography
+python tools\kit_lock.py unlock kit\KICKSTART.md.enc
+```
+
+The password is not stored in this repository. Type it only into the script prompt.
+
 ## Data model
 
 Star Schema, all relationships one-to-many and single-direction from the dimension to the fact:
@@ -141,6 +160,9 @@ Used to validate DAX measures (VND as generated; USD at 25,000 VND per USD). Net
 | [Architecture](docs/architecture.md) | Data, model, report build, theme, how Claude was used, validation |
 | [Measures](docs/measures.md) | All 28 measures with DAX and formats |
 | [Templates](templates/README.md) | Reuse the measures and theme in a new project without AI |
+| [Commands](docs/commands.md) | Every script and command in the repo, with options and examples |
+| [`tools/check_env.ps1`](tools/check_env.ps1) | Environment check: lists missing tools and offers to install them (no Python needed) |
+| `kit/KICKSTART.md.enc` | Password-locked playbook that lets Claude run a new project end to end (unlock with `tools/kit_lock.py`) |
 
 ## License
 

@@ -7,3 +7,10 @@ __pycache__/
 # Windows
 Thumbs.db
 desktop.ini
+
+# Unlocked kickstart (only the .enc file is committed)
+kit/KICKSTART.md
+.env
+
+# Machine-specific environment report from tools/check_env.ps1
+docs/setup-check.md
